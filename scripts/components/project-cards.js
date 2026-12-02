@@ -18,9 +18,10 @@ function renderProjectCards(grid, projects) {
     for (const project of projects) {
         const article = document.createElement('article');
         article.className = 'card';
+        article.dataset.accent = project.accent || 'purple';
         article.dataset.tags = (project.tagsData || []).join(' ');
         article.dataset.status = normalizeStatus(project.status);
-        article.dataset.search = [project.title, project.description, project.badge, ...(project.tags || [])].join(' ').toLowerCase();
+        article.dataset.search = [project.title, project.description, project.badge, ...(project.tags || []), ...(project.highlights || [])].join(' ').toLowerCase();
         const coverLink = document.createElement(project.viewHref ? 'a' : 'div');
         coverLink.className = 'coverLink';
         coverLink.setAttribute('aria-label', `Read about ${project.title}`);
@@ -32,6 +33,7 @@ function renderProjectCards(grid, projects) {
             img.src = project.cover.image;
             img.alt = project.cover.ariaLabel || `${project.title} project`;
             img.loading = 'lazy';
+            img.className = 'frame__img';
             if (project.cover.srcset) {
                 img.srcset = project.cover.srcset;
                 img.sizes = '(max-width: 600px) 85vw, (min-width: 1440px) 560px, 42vw';
@@ -52,6 +54,7 @@ function renderProjectCards(grid, projects) {
         const meta = document.createElement('div');
         meta.className = 'cardCategory';
         const category = document.createElement('span');
+        category.className = 'cardBadge';
         category.textContent = project.badge || 'Project';
         const status = document.createElement('span');
         status.className = `projectStatus projectStatus--${normalizeStatus(project.status)}`;
@@ -70,6 +73,13 @@ function renderProjectCards(grid, projects) {
         const description = document.createElement('p');
         description.className = 'cardDescription';
         description.textContent = project.description || '';
+        const highlights = document.createElement('ul');
+        highlights.className = 'cardHighlights';
+        for (const value of (project.highlights || project.bullets || []).slice(0, 2)) {
+            const item = document.createElement('li');
+            item.textContent = value;
+            highlights.append(item);
+        }
         const footer = document.createElement('div');
         footer.className = 'cardFooter';
         const tags = document.createElement('div');
@@ -80,9 +90,24 @@ function renderProjectCards(grid, projects) {
             tags.append(tag);
         }
         const update = getProjectLatestUpdate(project);
-        if (update?.display) article.title = `Updated ${update.display}`;
-        footer.append(tags);
-        body.append(meta, titleRow, description, footer);
+        if (update?.display) {
+            const date = document.createElement('time');
+            date.className = 'cardDate';
+            date.dateTime = update.raw;
+            date.textContent = `Updated ${update.display}`;
+            footer.append(date);
+        }
+        if (project.viewHref) {
+            const action = document.createElement('a');
+            action.className = 'cardAction';
+            action.href = project.viewHref;
+            action.setAttribute('aria-label', `View ${project.title}`);
+            action.innerHTML = 'View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>';
+            footer.append(action);
+        }
+        body.append(meta, titleRow, description);
+        if (highlights.childElementCount) body.append(highlights);
+        body.append(tags, footer);
         article.append(coverLink, body);
         fragment.append(article);
     }

@@ -30,7 +30,12 @@
         "desc": "A flight search tool focused on fast filtering, clean UI, and reproducible results. Built for single traveler, return flights, and Euro pricing.",
         "img": "/assets/projects/flight-search/thumbnail.png"
       },
-      "previewImage": "/assets/projects/flight-search/thumbnail.png"
+      "previewImage": "/assets/projects/flight-search/thumbnail.png",
+      "accent": "purple",
+      "highlights": [
+        "Budget & trip-duration filters",
+        "Paginated flight results"
+      ]
     },
     {
       "title": "YTGrab",
@@ -62,7 +67,12 @@
         "desc": "A modern desktop YouTube downloader built around format selection, queue-based batch downloads, playlist control, thumbnail previews, live progress, saved history, and optional cookies.txt support for stricter verification cases.",
         "img": "/assets/projects/youtube-downloader/thumbnail.png"
       },
-      "previewImage": "/assets/projects/youtube-downloader/thumbnail.png"
+      "previewImage": "/assets/projects/youtube-downloader/thumbnail.png",
+      "accent": "peach",
+      "highlights": [
+        "Video & audio quality selection",
+        "Queued batch downloads"
+      ]
     },
     {
       "title": "Simulation Framework",
@@ -94,7 +104,12 @@
         "desc": "Work developed as part of my Master's thesis, focusing on building a discrete event simulation framework that integrates real data for testing various scenarios.",
         "img": "/assets/projects/simulation-framework/thumbnail.png"
       },
-      "previewImage": "/assets/projects/simulation-framework/thumbnail.png"
+      "previewImage": "/assets/projects/simulation-framework/thumbnail.png",
+      "accent": "green",
+      "highlights": [
+        "Discrete-event simulation",
+        "What-if scenarios with real data"
+      ]
     },
     {
       "title": "Production Planner",
@@ -126,7 +141,12 @@
         "desc": "Developed as a secondary project during my Master's thesis, this application focuses on optimizing production schedules and assembly lines using DFS and BFS algorithms for efficient task scheduling.",
         "img": "/assets/projects/production-planner/thumbnail.svg"
       },
-      "previewImage": "/assets/projects/production-planner/thumbnail.svg"
+      "previewImage": "/assets/projects/production-planner/thumbnail.svg",
+      "accent": "sand",
+      "highlights": [
+        "DFS & BFS scheduling",
+        "Production-line optimization"
+      ]
     },
     {
       "title": "ESP32 LED Controller",
@@ -163,7 +183,12 @@
         "desc": "WiFi-enabled ESP32 LED strip controller firmware with a responsive web UI.",
         "img": "/assets/projects/led-controller/thumbnail.png"
       },
-      "previewImage": "/assets/projects/led-controller/thumbnail.png"
+      "previewImage": "/assets/projects/led-controller/thumbnail.png",
+      "accent": "peach",
+      "highlights": [
+        "On-device FastLED animations",
+        "Live Wi-Fi control at led.local"
+      ]
     },
     {
       "title": "Gerador de Sopas de Letras",
@@ -196,7 +221,12 @@
         "desc": "A local Python generator for printable word-search books and puzzle pages. It supports battle layouts and single-puzzle formats, builds grids from curated JSON word pools, adjusts filler complexity by difficulty, and exports numbered LaTeX pages plus a ready-to-compile main.tex.",
         "img": "/assets/projects/sopa-de-letras/thumbnail.png"
       },
-      "previewImage": "/assets/projects/sopa-de-letras/thumbnail.png"
+      "previewImage": "/assets/projects/sopa-de-letras/thumbnail.png",
+      "accent": "sand",
+      "highlights": [
+        "Battle pages & puzzle books",
+        "LaTeX export workflow"
+      ]
     },
     {
       "title": "Batalha Naval RPG",
@@ -229,7 +259,12 @@
         "desc": "A Qt/C++ implementation of a Battleship-inspired tactical game with character-specific skills, AI and online play. Includes client/server networking, board/object management, and a polished UI.",
         "img": "/assets/projects/batalha-naval-rpg/thumbnail.png"
       },
-      "previewImage": "/assets/projects/batalha-naval-rpg/thumbnail.png"
+      "previewImage": "/assets/projects/batalha-naval-rpg/thumbnail.png",
+      "accent": "purple",
+      "highlights": [
+        "Character skills & tactical combat",
+        "CPU opponent & online multiplayer"
+      ]
     },
     {
       "title": "DBS Item Shop",
@@ -263,7 +298,12 @@
         "desc": "A course web application created for the Djabusabi group and implemented as an online store. The report covers its data model, documented use cases, customer shopping flow, order handling, administrator product and user management, shared templates, and phased development plan.",
         "img": "/assets/projects/dbs-item-shop/thumbnail.png"
       },
-      "previewImage": "/assets/projects/dbs-item-shop/thumbnail.png"
+      "previewImage": "/assets/projects/dbs-item-shop/thumbnail.png",
+      "accent": "peach",
+      "highlights": [
+        "Accounts, cart & checkout",
+        "Product & user administration"
+      ]
     },
     {
       "title": "Terminal Games Collection",
@@ -296,7 +336,12 @@
         "desc": "A set of terminal/console games written while learning C and C++. The new portfolio page explains the original implementation and includes playable browser ports with terminal-style rendering.",
         "img": "/assets/projects/terminal-games/thumbnail.png"
       },
-      "previewImage": "/assets/projects/terminal-games/thumbnail.png"
+      "previewImage": "/assets/projects/terminal-games/thumbnail.png",
+      "accent": "green",
+      "highlights": [
+        "Three playable browser ports",
+        "Original C/C++ source preserved"
+      ]
     },
     {
       "title": "Conveyor Sorting State Machines",
@@ -330,7 +375,12 @@
         "desc": "Implements a deterministic control loop in C with multiple finite state machines for an operator panel and two conveyor subsystems (blue/green). Uses edge detection, millisecond timers, and Modbus TCP mapping to drive actuators and keep item counters—built to run against a simulator (Factorio-style).",
         "img": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg"
       },
-      "previewImage": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg"
+      "previewImage": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg",
+      "accent": "green",
+      "highlights": [
+        "Interacting state machines",
+        "Modbus TCP & edge detection"
+      ]
     }
   ]
 }

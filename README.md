@@ -24,6 +24,8 @@ Open http://127.0.0.1:4173. The build writes the public website to `dist/` and e
   "title": "Project name",
   "badge": "Project category",
   "status": "in-progress",
+  "accent": "purple",
+  "highlights": ["First key capability", "Second key capability"],
   "latestUpdate": "2026-12-02",
   "description": "One or two sentences explaining what it does.",
   "tags": ["Python", "Simulation"],
@@ -42,6 +44,8 @@ Open http://127.0.0.1:4173. The build writes the public website to `dist/` and e
 
 3. If there is a case study, copy [the case-study template](./docs/project-template.html) to `projects/<project-name>/index.html`, then replace the content. Give every project its own page and set `viewHref` to that route. Cards link directly to the page; there are no quick-preview dialogs.
 4. Run `npm test` and preview the result. Technology filters and status options are generated from the catalogue automatically; newest updates appear first. Existing tags are `python`, `c-cpp`, `plc`, `arduino`, `php`, and `js`; additional tag values work too.
+
+Card accents: `purple`, `green`, `peach`, or `sand`. Add two short, factual `highlights` to emphasize what the project does. These also appear in search.
 
 Statuses: `complete`, `in-progress`, `paused`, `incomplete`, `to-be-started`. The existing date-object format `{ "date": "2026-12-02", "label": "Optional display label" }` also works.
 

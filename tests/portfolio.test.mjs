@@ -46,6 +46,9 @@ test('every project has an organized thumbnail and its own case-study page', asy
         assert.ok(project.cover.image.startsWith('/assets/'), project.title);
         assert.match(project.cover.image, /^\/assets\/projects\/[^/]+\/thumbnail\.(png|svg)$/, project.title);
         assert.ok(project.cover.ariaLabel, project.title);
+        assert.ok(['purple', 'green', 'peach', 'sand'].includes(project.accent), project.title);
+        assert.equal(project.highlights.length, 2, project.title);
+        assert.ok(project.highlights.every(value => typeof value === 'string' && value.trim()), project.title);
         await access(resolve(root, '.' + project.cover.image));
         assert.ok(project.viewHref.startsWith('/projects/'), project.title);
         await access(resolve(root, '.' + project.viewHref, 'index.html'));

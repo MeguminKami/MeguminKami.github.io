@@ -18,7 +18,7 @@ The direction roll assigned 3, seed:ca6e08e858aaba5f. Catalog challengers were c
 
 THESIS: An engineering exhibition catalogue places working artifacts ahead of self-description. Keep the owner?s restored original thumbnails, section icons and social brand icons. Maintain the jf. identity.
 
-OWN-WORLD: Muted #7D5BA6 is the display-plinth colour. Sand and peach support real UI screenshots; green is a small status accent. Self-hosted Manrope, a compact jf. signature, open project cards, clean capsule filters, quiet controls.
+OWN-WORLD: Muted #7D5BA6 is the display-plinth colour. Sand and peach support real UI screenshots; green is a small status accent. Self-hosted Manrope, a compact jf. signature, project cards with palette-coded capabilities, clean capsule filters, quiet controls.
 
 STORY: Understand João's field, open the real thesis case study, then search the work or narrow by technology and status. Read concise background and reach the existing contacts.
 
