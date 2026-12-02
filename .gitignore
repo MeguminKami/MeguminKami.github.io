@@ -54,3 +54,8 @@ build/
 
 # System files
 .gitkeep
+# Local design review and browser runtime
+.taste-skill/
+.impeccable/review/
+.impeccable/media/
+.impeccable/questions/

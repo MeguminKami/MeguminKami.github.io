@@ -1,4 +1,3 @@
-
 {
   "projects": [
     {
@@ -6,101 +5,128 @@
       "badge": "Python Website",
       "status": "complete",
       "latestUpdate": "2026-02-07",
-      "tagsData": ["python"],
-      "description": "Fast flight filtering with clean UI and reproducible results for single travelers",
+      "tagsData": [
+        "python"
+      ],
+      "description": "Find return flights by budget and trip duration, with repeatable searches and a clear results view.",
       "bullets": [
         "Search window + min/max trip duration",
         "Paginated cheapest results",
         "Clear architecture + documented setup"
       ],
-      "tags": ["Python", "API Integration", "Web UI"],
+      "tags": [
+        "Python",
+        "API Integration",
+        "Web UI"
+      ],
       "viewHref": "/projects/flight-search/",
       "cover": {
-        "ariaLabel": "Flight Search Tool cover",
-        "image": "/assets/projects/flight-search/cover.png"
+        "image": "/assets/projects/flight-search/thumbnail.png",
+        "ariaLabel": "Flight Search Tool cover"
       },
       "modal": {
         "title": "Flight Search Tool",
         "sub": "Python Website",
         "desc": "A flight search tool focused on fast filtering, clean UI, and reproducible results. Built for single traveler, return flights, and Euro pricing.",
-        "img": "/assets/projects/flight-search/cover.png"
-      }
+        "img": "/assets/projects/flight-search/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/flight-search/thumbnail.png"
     },
     {
       "title": "YTGrab",
       "badge": "Python Desktop App",
       "status": "complete",
       "latestUpdate": "2026-03-22",
-      "description": "Modern desktop YouTube downloader with MP4 and MP3 quality selection, playlist handling, queue-based downloads, live progress, and saved history.",
+      "description": "A desktop tool for video and audio downloads, with quality selection, a download queue, and history.",
       "bullets": [
         "Real video and audio quality choices powered by yt-dlp format discovery",
         "Queue-based workflow with previews, batch downloads, and progress tracking",
         "Playlist entry selection, merge mode, history, and cookies.txt support"
       ],
-      "tags": ["Python", "CustomTkinter", "yt-dlp"],
-      "tagsData": ["python"],
+      "tags": [
+        "Python",
+        "CustomTkinter",
+        "yt-dlp"
+      ],
+      "tagsData": [
+        "python"
+      ],
       "viewHref": "/projects/youtube-downloader/",
       "cover": {
-        "ariaLabel": "YTGrab desktop application cover",
-        "image": "/assets/projects/youtube-downloader/cover.png"
+        "image": "/assets/projects/youtube-downloader/thumbnail.png",
+        "ariaLabel": "YTGrab desktop application cover"
       },
       "modal": {
         "title": "YTGrab",
         "sub": "Python Desktop Application",
         "desc": "A modern desktop YouTube downloader built around format selection, queue-based batch downloads, playlist control, thumbnail previews, live progress, saved history, and optional cookies.txt support for stricter verification cases.",
-        "img": "/assets/projects/youtube-downloader/cover.png"
-      }
+        "img": "/assets/projects/youtube-downloader/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/youtube-downloader/thumbnail.png"
     },
     {
       "title": "Simulation Framework",
       "badge": "Python Project",
       "status": "complete",
       "latestUpdate": "2026-01-15",
-      "description": "Work developed as part of my Master's thesis, focusing on building a discrete event simulation framework that integrates real data for testing various scenarios.",
+      "description": "Model assembly lines, test production scenarios, and explore human-machine collaboration before changing the real system.",
       "bullets": [
         "Discrete event simulation engine",
         "Real data integration",
         "what-if scenario testing with statistical analysis"
       ],
-      "tags": ["Python", "System Modeling", "Simulation"],
-      "tagsData": ["python"],
+      "tags": [
+        "Python",
+        "System Modeling",
+        "Simulation"
+      ],
+      "tagsData": [
+        "python"
+      ],
       "viewHref": "/projects/simulation-framework/",
       "cover": {
-        "ariaLabel": "Simulation Framework cover",
-        "image": "/assets/projects/simulation-framework/thumbnail.png"
+        "image": "/assets/projects/simulation-framework/thumbnail.png",
+        "ariaLabel": "Simulation Framework cover"
       },
       "modal": {
         "title": "Simulation Framework",
         "sub": "Master Thesis Python Project",
         "desc": "Work developed as part of my Master's thesis, focusing on building a discrete event simulation framework that integrates real data for testing various scenarios.",
         "img": "/assets/projects/simulation-framework/thumbnail.png"
-      }
+      },
+      "previewImage": "/assets/projects/simulation-framework/thumbnail.png"
     },
-
     {
       "title": "Production Planner",
       "badge": "Python Project",
       "status": "incomplete",
       "latestUpdate": "2020-12-20",
-      "description": "Developed as a secondary project during my Master's thesis, this application focuses on optimizing production schedules.",
+      "description": "An unfinished scheduling tool exploring task dependencies and production planning with DFS and BFS.",
       "bullets": [
         "Application to optimize production schedules or assembly lines",
         "Real data integration capabilities",
         "Uses DFS and BFS algorithms for task scheduling"
       ],
-      "tags": ["Python", "Scheduling Algorithms", "Optimization"],
-      "tagsData": ["python"],
-      "viewHref": "",
+      "tags": [
+        "Python",
+        "Scheduling Algorithms",
+        "Optimization"
+      ],
+      "tagsData": [
+        "python"
+      ],
+      "viewHref": "/projects/production-planner/",
       "cover": {
-        "ariaLabel": "Simulation Framework cover",
-        "image": ""
+        "image": "/assets/projects/production-planner/thumbnail.svg",
+        "ariaLabel": "Illustrative task-dependency schedule for the unfinished production planner"
       },
       "modal": {
         "title": "Production Planner",
         "sub": "Secondary Master Thesis Python Project",
         "desc": "Developed as a secondary project during my Master's thesis, this application focuses on optimizing production schedules and assembly lines using DFS and BFS algorithms for efficient task scheduling.",
-        "img": ""
-      }
+        "img": "/assets/projects/production-planner/thumbnail.svg"
+      },
+      "previewImage": "/assets/projects/production-planner/thumbnail.svg"
     },
     {
       "title": "ESP32 LED Controller",
@@ -109,150 +135,202 @@
       "latestUpdate": {
         "date": "2026-03-28"
       },
-      "description": "WiFi-enabled ESP32 LED strip controller firmware with a responsive web UI.",
+      "description": "On-device LED animations and a Wi-Fi control interface, built around an ESP32 and FastLED.",
       "bullets": [
         "ESP32 firmware renders LED animations on-device with FastLED",
         "Hosts a responsive web UI from LittleFS for live Wi-Fi control at led.local",
         "Standard and themed modes with live preview, presets, and per-mode tuning"
       ],
-      "tags": ["C++", "Arduino", "JavaScript", "Web UI"],
-      "tagsData": ["c-cpp","js","arduino"],
+      "tags": [
+        "C++",
+        "Arduino",
+        "JavaScript",
+        "Web UI"
+      ],
+      "tagsData": [
+        "c-cpp",
+        "js",
+        "arduino"
+      ],
       "viewHref": "/projects/led-controller/",
       "cover": {
-        "ariaLabel": "ESP32 LED Controller UI screenshot",
-        "image": "/assets/projects/led-controller/banner.png"
+        "image": "/assets/projects/led-controller/thumbnail.png",
+        "ariaLabel": "ESP32 LED Controller UI screenshot"
       },
       "modal": {
         "title": "ESP32 LED Controller",
         "sub": "Personal Led Strip Controller",
         "desc": "WiFi-enabled ESP32 LED strip controller firmware with a responsive web UI.",
-        "img": "/assets/projects/led-controller/banner.png"
-      }
+        "img": "/assets/projects/led-controller/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/led-controller/thumbnail.png"
     },
     {
       "title": "Gerador de Sopas de Letras",
       "badge": "Python + LaTeX Tool",
       "status": "complete",
       "latestUpdate": "2026-03-13",
-      "description": "Printable word-search generator for battle pages, puzzle books, and single-page exports with a structured LaTeX workflow.",
+      "description": "A Python and LaTeX tool that turns word lists into printable puzzle books and battle pages.",
       "bullets": [
         "Generates multiple printable layouts, from paired battle pages to large single-puzzle spreads",
         "Uses length-based JSON word pools, placement retries, and difficulty-aware filler letters",
         "Exports numbered LaTeX pages plus an updated main.tex for full-book compilation"
       ],
-      "tags": ["Python", "LaTeX", "Puzzle Generation", "Print Design"],
-      "tagsData": ["python"],
+      "tags": [
+        "Python",
+        "LaTeX",
+        "Puzzle Generation",
+        "Print Design"
+      ],
+      "tagsData": [
+        "python"
+      ],
       "viewHref": "/projects/sopa-de-letras/",
       "cover": {
-        "ariaLabel": "Gerador de Sopas de Letras booklet cover illustration",
-        "image": "/assets/projects/sopa-de-letras/cover.png"
+        "image": "/assets/projects/sopa-de-letras/thumbnail.png",
+        "ariaLabel": "Gerador de Sopas de Letras booklet cover illustration"
       },
       "modal": {
         "title": "Gerador de Sopas de Letras",
         "sub": "Printable word-search book generator",
         "desc": "A local Python generator for printable word-search books and puzzle pages. It supports battle layouts and single-puzzle formats, builds grids from curated JSON word pools, adjusts filler complexity by difficulty, and exports numbered LaTeX pages plus a ready-to-compile main.tex.",
-        "img": "/assets/projects/sopa-de-letras/cover.png"
-      }
+        "img": "/assets/projects/sopa-de-letras/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/sopa-de-letras/thumbnail.png"
     },
     {
       "title": "Batalha Naval RPG",
       "badge": "C++ OOP Game",
       "status": "complete",
       "latestUpdate": "2020-09-17",
-      "description": "Custom Battleship-style tactical RPG built with C++ and Qt for a Master's course. Features character classes, skill-based attacks, AI opponent logic, and online multiplayer support.",
+      "description": "A C++ and Qt take on Battleship, with character skills, a CPU opponent, and online multiplayer.",
       "bullets": [
         "Turn-based naval combat with RPG elements: characters, passives, skills, action points and varied AOEs",
         "Online multiplayer (client/server) with join-code decoding, lobby flow and TCP networking alongside local CPU opponent",
         "Qt GUI with draggable ship placement, 12x12 board rendering, hit/miss tracking and visual feedback"
       ],
-      "tags": ["C++", "Qt", "OOP","Multiplayer"],
-      "tagsData": ["c-cpp"],
+      "tags": [
+        "C++",
+        "Qt",
+        "OOP",
+        "Multiplayer"
+      ],
+      "tagsData": [
+        "c-cpp"
+      ],
       "viewHref": "/projects/batalha-naval-rpg/",
       "cover": {
-        "ariaLabel": "Batalha Naval RPG tactical board cover art",
-        "image": "/assets/projects/batalha-naval-rpg/cover.png"
+        "image": "/assets/projects/batalha-naval-rpg/thumbnail.png",
+        "ariaLabel": "Batalha Naval RPG tactical board cover art"
       },
       "modal": {
         "title": "Batalha Naval RPG",
         "sub": "Custom Battleship RPG developed for a Master's course",
         "desc": "A Qt/C++ implementation of a Battleship-inspired tactical game with character-specific skills, AI and online play. Includes client/server networking, board/object management, and a polished UI.",
-        "img": "/assets/projects/batalha-naval-rpg/cover.png"
-      }
+        "img": "/assets/projects/batalha-naval-rpg/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/batalha-naval-rpg/thumbnail.png"
     },
     {
       "title": "DBS Item Shop",
       "badge": "PHP Course Project",
       "status": "complete",
       "latestUpdate": "2024-04-24",
-      "description": "PHP coursework project for Concecao de SIE centered on the Djabusabi online store, customer shopping flows, and administration.",
+      "description": "A PHP course project covering a complete shopping flow, customer accounts, and store administration.",
       "bullets": [
         "Authentication, signup, searchable catalog, product pages, cart, checkout, and order history for customers",
         "Administrator area for product CRUD, user CRUD, and broader store management responsibilities",
         "Course report documents the original PHP application; the portfolio demo only helps visualize the interface"
       ],
-      "tags": ["PHP", "JavaScript", "HTML/CSS", "Web App"],
-      "tagsData": ["php","js"],
+      "tags": [
+        "PHP",
+        "JavaScript",
+        "HTML/CSS",
+        "Web App"
+      ],
+      "tagsData": [
+        "php",
+        "js"
+      ],
       "viewHref": "/projects/dbs-item-shop/",
       "cover": {
-        "ariaLabel": "DBS Item Shop landing page preview",
-        "image": "/assets/projects/dbs-item-shop/thumbnail.png"
+        "image": "/assets/projects/dbs-item-shop/thumbnail.png",
+        "ariaLabel": "DBS Item Shop landing page preview"
       },
       "modal": {
         "title": "DBS Item Shop",
         "sub": "Concecao de SIE PHP online store project",
         "desc": "A course web application created for the Djabusabi group and implemented as an online store. The report covers its data model, documented use cases, customer shopping flow, order handling, administrator product and user management, shared templates, and phased development plan.",
-        "img": "/demos/dbs-item-shop/assets/images/mainpage-image1.jpg"
-      }
+        "img": "/assets/projects/dbs-item-shop/thumbnail.png"
+      },
+      "previewImage": "/assets/projects/dbs-item-shop/thumbnail.png"
     },
     {
       "title": "Terminal Games Collection",
       "badge": "C++ Projects",
       "status": "complete",
       "latestUpdate": "2026-06-05",
-      "description": "A collection of terminal-based C and C++ learning games with browser-playable terminal-style ports. Includes maze and dungeon games that exercise game loops, movement logic, randomization, classes and simple enemy behavior.",
+      "description": "C and C++ learning projects, brought to the browser as playable terminal games.",
       "bullets": [
         "Playable browser ports of Here Be Dragons, Dragon's Bane and Torment",
         "Copied C/C++ source archive preserved under demos for reference",
         "Educational projects focused on functions, classes, terminal input, screen clearing and game-loop structure"
       ],
-      "tags": ["C", "C++", "Terminal Games", "Educational"],
-      "tagsData": ["c-cpp"],
+      "tags": [
+        "C",
+        "C++",
+        "Terminal Games",
+        "Educational"
+      ],
+      "tagsData": [
+        "c-cpp"
+      ],
       "viewHref": "/projects/terminal-games/",
       "cover": {
-        "ariaLabel": "Terminal gameplay example",
-        "image": "/assets/projects/terminal-games/thumbnail.png"
+        "image": "/assets/projects/terminal-games/thumbnail.png",
+        "ariaLabel": "Terminal gameplay example"
       },
       "modal": {
         "title": "Terminal Games Collection",
         "sub": "BSc Programming course projects",
         "desc": "A set of terminal/console games written while learning C and C++. The new portfolio page explains the original implementation and includes playable browser ports with terminal-style rendering.",
         "img": "/assets/projects/terminal-games/thumbnail.png"
-      }
+      },
+      "previewImage": "/assets/projects/terminal-games/thumbnail.png"
     },
     {
       "title": "Conveyor Sorting State Machines",
       "badge": "C / PLC Project",
       "status": "complete",
       "latestUpdate": "2026-03-30",
-      "description": "A PLC-style controller written in C that implements multiple interacting finite state machines connected by Modbus TCP to the sim env Factorio.",
+      "description": "A C controller with interacting state machines, edge detection, and Modbus TCP communication.",
       "bullets": [
         "PLC controller in C with multiple finite state machines for operator panel and two conveyor subsystems",
         "Cycle-based timers in milliseconds plus rising/falling-edge detection for sensor events",
         "Modbus TCP for integration with an external simulator"
       ],
-      "tags": ["C", "PLC", "Modbus", "Industrial Automation"],
-      "tagsData": ["c-cpp", "plc"],
-      "viewHref": "",
+      "tags": [
+        "C",
+        "PLC",
+        "Modbus",
+        "Industrial Automation"
+      ],
+      "tagsData": [
+        "c-cpp",
+        "plc"
+      ],
+      "viewHref": "/projects/conveyor-sorting-state-machines/",
       "cover": {
-        "ariaLabel": "Finite state machine diagram for conveyor sorting",
-        "image": ""
+        "image": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg",
+        "ariaLabel": "Control-flow diagram showing sensors, state machines, and two conveyor subsystems"
       },
       "modal": {
         "title": "Conveyor Sorting State Machines",
         "sub": "PLC-style FSM controller with Modbus I/O",
         "desc": "Implements a deterministic control loop in C with multiple finite state machines for an operator panel and two conveyor subsystems (blue/green). Uses edge detection, millisecond timers, and Modbus TCP mapping to drive actuators and keep item counters—built to run against a simulator (Factorio-style).",
-        "img": ""
-      }
+        "img": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg"
+      },
+      "previewImage": "/assets/projects/conveyor-sorting-state-machines/thumbnail.svg"
     }
   ]
 }

@@ -45,7 +45,7 @@ function bindThemeToggle() {
         const isLight = document.body.classList.contains("light");
         const nextTheme = isLight ? "dark" : "light";
         applyTheme(nextTheme);
-        localStorage.setItem(THEME_KEY, nextTheme);
+        try { localStorage.setItem(THEME_KEY, nextTheme); } catch { /* Keep the theme usable without storage. */ }
     });
 }
 
@@ -67,7 +67,7 @@ export function initSmoothScroll() {
 
             window.scrollTo({
                 top: targetPosition,
-                behavior: "smooth",
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? "instant" : "smooth",
             });
         });
     });
@@ -81,6 +81,25 @@ export async function initSharedLayout() {
 
     updateNavLinksForPage();
     bindThemeToggle();
+    applyTheme(document.body.classList.contains('light') ? 'light' : 'dark');
+    const menuButton = document.getElementById('menuBtn');
+    const nav = document.getElementById('navLinks');
+    function closeMenu() {
+        nav?.classList.remove('isOpen');
+        menuButton?.setAttribute('aria-expanded', 'false');
+        menuButton?.setAttribute('aria-label', 'Open navigation');
+    }
+    menuButton?.addEventListener('click', () => {
+        const open = nav.classList.toggle('isOpen');
+        menuButton.setAttribute('aria-expanded', String(open));
+        menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    });
+    nav?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && nav?.classList.contains('isOpen')) { closeMenu(); menuButton.focus(); }
+    });
+    const backTop = document.querySelector('.backTop');
+    if (backTop && !document.getElementById('main')) backTop.href = '#siteHeader';
     updateFooterYear();
     initSmoothScroll();
 }

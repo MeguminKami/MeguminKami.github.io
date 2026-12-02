@@ -1,106 +1,19 @@
-﻿/* ============================================
-   NAVIGATION
-   ============================================ */
-
-.siteHeader {
-    width: 100%;
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 1rem 1.25rem;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    backdrop-filter: blur(10px);
-    box-shadow: var(--shadow-sm);
-    margin-bottom: 2rem;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-}
-
-.avatar {
-    width: 44px;
-    height: 44px;
-    border-radius: var(--radius-sm);
-    background-color: var(--surface-2);
-    background-image: url("/assets/site/me/me.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    border: 1px solid var(--border);
-    box-shadow: var(--shadow-sm);
-    overflow: hidden;
-    flex-shrink: 0;
-}
-
-.name {
-    font-weight: 700;
-    font-size: 1rem;
-    letter-spacing: 0.01em;
-}
-
-.headline {
-    font-size: 0.8125rem;
-    color: var(--text-muted);
-    margin-top: 2px;
-}
-
-.navLinks {
-    display: flex;
-    gap: 1.5rem;
-    margin-left: auto;
-    margin-right: 1rem;
-}
-
-.navLink {
-    font-size: 0.9375rem;
-    font-weight: 500;
-    color: var(--text-muted);
-    transition: color 0.2s ease;
-}
-
-.navLink:hover {
-    color: var(--text);
-}
-
-@media (max-width: 768px) {
-    .navLinks {
-        display: none;
-    }
-}
-
-.iconBtn {
-    width: 44px;
-    height: 44px;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text);
-    font-size: 1.25rem;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.iconBtn:hover {
-    background: var(--bg-alt);
-    transform: translateY(-1px);
-}
-
-.iconBtn:focus-visible {
-    outline: 2px solid var(--accent-blue);
-    outline-offset: 2px;
-}
-
+﻿.topbar { min-height: 104px; display: flex; align-items: center; gap: 32px; border-bottom: 1px solid var(--border); position: relative; z-index: 30; }
+.brand { display: flex; gap: 16px; align-items: center; flex-shrink: 0; }
+.brandMark, .footerSignature { font-weight: 800; font-size: 34px; letter-spacing: -.04em; line-height: 1; }
+.brandMark { width: 48px; height: 48px; border-radius: 13px; color: #fff; background: var(--purple); display: grid; place-items: center; padding-bottom: 5px; }
+.brandIdentity { display: flex; flex-direction: column; }
+.name { font-size: 16px; font-weight: 750; line-height: 1.4; }
+.headline { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+.navLinks { display: flex; align-items: center; gap: 36px; margin-left: auto; }
+.navLink { display: inline-flex; min-height: 44px; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; }
+.navLink:last-child { color: var(--accent-blue); }
+.navLink svg { width: 17px; height: 17px; }
+.navControls { display: flex; gap: 8px; }
+.iconBtn { width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; display: grid; place-items: center; background: transparent; padding: 10px; transition: background .15s; }
+.iconBtn:hover { background: var(--surface-2); }
+.themeMoon, body.light .themeSun { display: none; }
+body.light .themeMoon { display: block; }
+.menuBtn { display: none; }
+@media (max-width: 700px) { .topbar { min-height: 88px; gap: 12px; } .brand { gap: 10px; } .brandMark { width: 42px; height: 42px; font-size: 30px; } .name { font-size: 14px; } .headline { font-size: 11px; } .navControls { margin-left: auto; } .menuBtn { display: grid; } .navLinks { display: none; } .navLinks.isOpen { display: flex; position: absolute; top: calc(100% + 1px); inset-inline: -20px; margin: 0; padding: 24px; flex-direction: column; align-items: stretch; gap: 8px; background: var(--bg); border-bottom: 1px solid var(--border); } .navLink { font-size: 20px; min-height: 56px; } }
+@media (max-width: 359px) { .headline { display: none; } .name { max-width: 90px; } }

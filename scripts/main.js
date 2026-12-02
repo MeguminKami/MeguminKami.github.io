@@ -5,17 +5,17 @@ import { initImageSliders } from "./components/image-slider.js";
 import { initSharedLayout } from "./components/layout.js";
 import { initLightboxGallery } from "./components/lightbox.js";
 import { initBeforeAfterSliders, initCodeCopyButtons } from "./components/media-tools.js";
-import { initQuickPreviewModal, initContactModal } from "./components/modals.js";
+import { initContactModal } from "./components/modals.js";
 import { initProjectsGrid } from "./components/project-cards.js";
 import { initBookletWidgets } from "./widgets/booklet-library.js";
 import { initSopaCliWidgets } from "./widgets/sopa-cli-widget.js";
 import { initTerminalGameShowcases } from "./widgets/terminal-games.js";
 import { initBatalhaNavalRpgWidgets } from "./widgets/batalha-naval-rpg.js";
+import "../assets/motion/motion.js";
 
 initTheme();
 
 async function initApp() {
-    initQuickPreviewModal();
     initContactModal();
     initLightboxGallery();
     initBeforeAfterSliders();

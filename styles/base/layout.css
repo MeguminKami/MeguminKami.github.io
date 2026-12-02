@@ -1,28 +1,6 @@
-﻿/* ============================================
-   LAYOUT
-   ============================================ */
-
-.wrap {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 2rem 1.25rem;
-}
-
-@media (max-width: 768px) {
-    .wrap {
-        padding: 1.5rem 1rem;
-    }
-}
-
-.section {
-    margin-top: 5rem;
-}
-
-.sectionTitle {
-    margin-bottom: 2rem;
-}
-
-.sectionTitle h2 {
-    margin-bottom: 0.5rem;
-}
-
+﻿.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 5.55vw, 80px); }
+.section { margin-top: 80px; }
+.sectionTitle { margin-bottom: 32px; }
+.sectionTitle h2 { margin-bottom: 8px; }
+section[id], footer[id], main[id] { scroll-margin-top: 24px; }
+@media (max-width: 600px) { .wrap { padding-inline: 20px; } .section { margin-top: 48px; } }

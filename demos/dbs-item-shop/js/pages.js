@@ -125,7 +125,7 @@ function renderHomePage() {
       <div class="main-page-divider"></div>
       <p class="main-page-key-sentence">Amigos, aventuras e grandes negocios - a tua loja epica!</p>
       <div class="main-page-buttons">
-        <a href="${toRootUrl("ex4.rar")}" download class="main-page-button">Codigo</a>
+        <a href="https://github.com/MeguminKami/MeguminKami.github.io/blob/main/demos/dbs-item-shop/ex4.rar" class="main-page-button" target="_blank" rel="noopener noreferrer">Codigo</a>
         <a href="${toRootUrl("ex4_report.pdf")}" download class="main-page-button">Relatorio</a>
       </div>
     </div>

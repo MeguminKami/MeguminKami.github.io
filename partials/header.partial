@@ -1,22 +1,5 @@
-<nav class="topbar" role="navigation" aria-label="Main navigation">
-    <div class="brand">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-            <div class="name">João Ferreira</div>
-            <div class="headline">Automation Engineer - M.EEC @ FEUP</div>
-        </div>
-    </div>
-    <div class="navLinks">
-        <a href="/index.html#projects" class="navLink" data-nav="projects">Projects</a>
-        <a href="/index.html#about" class="navLink" data-nav="about">About</a>
-        <a href="#contact" class="navLink" data-nav="contact">Contact</a>
-    </div>
-    <button
-            id="themeBtn"
-            class="iconBtn"
-            aria-label="Toggle theme"
-            title="Toggle light/dark mode"
-    >
-        <span class="icon" aria-hidden="true">◐</span>
-    </button>
+﻿<nav class="topbar" aria-label="Main navigation">
+    <a class="brand" href="/" aria-label="João Ferreira home"><span class="brandMark" aria-hidden="true">jf.</span><span class="brandIdentity"><span class="name">João Ferreira</span><span class="headline">Automation &amp; software</span></span></a>
+    <div class="navLinks" id="navLinks"><a href="/index.html#projects" class="navLink" data-nav="projects">Projects</a><a href="/index.html#about" class="navLink" data-nav="about">About</a><a href="#contact" class="navLink" data-nav="contact">Let’s talk <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    <div class="navControls"><button id="themeBtn" class="iconBtn" type="button" aria-label="Switch to dark theme" title="Switch colour theme"><svg class="themeMoon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.5A8.5 8.5 0 0 1 10.5 3a8.5 8.5 0 1 0 10 10.5Z"/></svg><svg class="themeSun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button id="menuBtn" class="iconBtn menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
 </nav>

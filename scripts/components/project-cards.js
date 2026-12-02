@@ -1,174 +1,115 @@
-import {
-    getProjectLatestUpdate,
-    loadProjectsData,
-    sortProjectsByLatestUpdate,
-    updateProjectsStat,
-} from "../core/projects.js";
+import { getProjectLatestUpdate, loadProjectsData, sortProjectsByLatestUpdate, updateProjectsStat } from '../core/projects.js';
 
-function normalizeStatusClass(status) {
-    const normalized = String(status || "").toLowerCase().trim();
-
-    if (normalized === "complete" || normalized === "completed" || normalized === "done") {
-        return "complete";
-    }
-
-    if (normalized === "in-progress" || normalized === "in progress" || normalized === "progress") {
-        return "in-progress";
-    }
-
-    if (normalized === "paused" || normalized === "on-hold" || normalized === "hold") {
-        return "paused";
-    }
-
-    if (normalized === "incomplete") return "incomplete";
-    if (normalized === "tbs" || normalized === "to be started") return "to-be-started";
-
-    return "paused";
+export function normalizeStatus(status) {
+    const value = String(status || '').toLowerCase().trim().replaceAll(' ', '-');
+    if (['complete', 'completed', 'done'].includes(value)) return 'complete';
+    if (['in-progress', 'progress'].includes(value)) return 'in-progress';
+    if (['paused', 'on-hold', 'hold'].includes(value)) return 'paused';
+    if (['tbs', 'to-be-started'].includes(value)) return 'to-be-started';
+    return value || 'paused';
 }
 
-function humanStatus(status) {
-    const normalized = String(status || "").toLowerCase().trim();
-
-    if (normalized === "complete" || normalized === "completed" || normalized === "done") {
-        return "Complete";
-    }
-
-    if (normalized === "in-progress" || normalized === "in progress" || normalized === "progress") {
-        return "In Progress";
-    }
-
-    if (normalized === "paused" || normalized === "on-hold" || normalized === "hold") {
-        return "Paused";
-    }
-
-    if (normalized === "incomplete") return "Incomplete";
-    if (normalized === "tbs" || normalized === "to be started") return "To Be Started";
-
-    return status || "Paused";
+export function humanStatus(status) {
+    return { complete: 'Complete', 'in-progress': 'In progress', paused: 'Paused', incomplete: 'Incomplete', 'to-be-started': 'Planned' }[normalizeStatus(status)] || status;
 }
 
-function renderProjectCards(gridElement, projects) {
-    gridElement.innerHTML = "";
-
+function renderProjectCards(grid, projects) {
     const fragment = document.createDocumentFragment();
-
-    projects.forEach((project) => {
-        const article = document.createElement("article");
-        article.className = "card";
-        article.dataset.tags = (project.tagsData || []).join(" ");
-        article.dataset.status = project.status || "";
-        article.style.cursor = "pointer";
-
-        const cover = document.createElement("div");
-        cover.className = "cover";
-        cover.setAttribute("role", "img");
-        cover.setAttribute(
-            "aria-label",
-            project.cover?.ariaLabel || `${project.title || "Project"} cover`
-        );
-
-        const imageUrl = project.cover?.image || "";
-        if (imageUrl) {
-            cover.style.backgroundImage = `url('${imageUrl}')`;
+    for (const project of projects) {
+        const article = document.createElement('article');
+        article.className = 'card';
+        article.dataset.tags = (project.tagsData || []).join(' ');
+        article.dataset.status = normalizeStatus(project.status);
+        article.dataset.search = [project.title, project.description, project.badge, ...(project.tags || [])].join(' ').toLowerCase();
+        const coverLink = document.createElement(project.viewHref ? 'a' : 'div');
+        coverLink.className = 'coverLink';
+        coverLink.setAttribute('aria-label', `Read about ${project.title}`);
+        if (project.viewHref) coverLink.href = project.viewHref;
+        const cover = document.createElement('div');
+        cover.className = 'cover';
+        if (project.cover?.image) {
+            const img = document.createElement('img');
+            img.src = project.cover.image;
+            img.alt = project.cover.ariaLabel || `${project.title} project`;
+            img.loading = 'lazy';
+            if (project.cover.srcset) {
+                img.srcset = project.cover.srcset;
+                img.sizes = '(max-width: 600px) 85vw, (min-width: 1440px) 560px, 42vw';
+            }
+            img.width = 1000;
+            img.height = 600;
+            cover.append(img);
+        } else {
+            cover.classList.add('cover--diagram');
+            const label = document.createElement('span');
+            label.className = 'coverFallback';
+            label.textContent = project.title;
+            cover.append(label);
         }
-
-        const body = document.createElement("div");
-        body.className = "cardBody";
-
-        const row = document.createElement("div");
-        row.className = "row";
-
-        const title = document.createElement("h3");
-        title.textContent = project.title || "Untitled Project";
-
-        const badge = document.createElement("span");
-        badge.className = "badge";
-        badge.textContent = project.badge || "Project";
-
-        const statusBadge = document.createElement("span");
-        statusBadge.className = `status-badge ${normalizeStatusClass(project.status)}`;
-        statusBadge.textContent = humanStatus(project.status);
-
-        row.append(title, badge, statusBadge);
-
-        const description = document.createElement("p");
-        description.className = "muted smallText";
-        description.textContent = project.description || "";
-
-        const latestUpdate = getProjectLatestUpdate(project);
-        const latestUpdateLine = document.createElement("p");
-        latestUpdateLine.className = "cardLatestUpdate smallText";
-        latestUpdateLine.textContent = latestUpdate?.display
-            ? `Latest update: ${latestUpdate.display}`
-            : "Latest update: not set";
-
-        const bullets = document.createElement("ul");
-        bullets.className = "bullets smallText";
-        (project.bullets || []).forEach((item) => {
-            const listItem = document.createElement("li");
-            listItem.textContent = item;
-            bullets.appendChild(listItem);
-        });
-
-        const tagsWrap = document.createElement("div");
-        tagsWrap.className = "tags";
-        (project.tags || []).forEach((item) => {
-            const tag = document.createElement("span");
-            tag.className = "tag";
-            tag.textContent = item;
-            tagsWrap.appendChild(tag);
-        });
-
-        const actions = document.createElement("div");
-        actions.className = "actions";
-
-        const viewLink = document.createElement("a");
-        viewLink.className = "btn primary small";
-        viewLink.href = project.viewHref || "#";
-        viewLink.textContent = "View Details";
-
-        const quickPreviewButton = document.createElement("button");
-        quickPreviewButton.className = "btn small";
-        quickPreviewButton.type = "button";
-        quickPreviewButton.textContent = "Quick Preview";
-        quickPreviewButton.dataset.modalTitle = project.modal?.title || project.title || "Project";
-        quickPreviewButton.dataset.modalSub = project.modal?.sub || "";
-        quickPreviewButton.dataset.modalDesc = project.modal?.desc || project.description || "";
-        quickPreviewButton.dataset.modalImg = project.modal?.img || project.cover?.image || "";
-
-        actions.append(viewLink, quickPreviewButton);
-        body.append(row, latestUpdateLine, description, bullets, tagsWrap, actions);
-        article.append(cover, body);
-
-        article.addEventListener("click", (event) => {
-            if (event.target.closest("button") || event.target.closest("a")) {
-                return;
-            }
-
-            const href = project.viewHref || "#";
-            if (href !== "#") {
-                window.location.href = href;
-            }
-        });
-
-        fragment.appendChild(article);
-    });
-
-    gridElement.appendChild(fragment);
+        coverLink.append(cover);
+        const body = document.createElement('div');
+        body.className = 'cardBody';
+        const meta = document.createElement('div');
+        meta.className = 'cardCategory';
+        const category = document.createElement('span');
+        category.textContent = project.badge || 'Project';
+        const status = document.createElement('span');
+        status.className = `projectStatus projectStatus--${normalizeStatus(project.status)}`;
+        status.textContent = humanStatus(project.status);
+        meta.append(category, status);
+        const titleRow = document.createElement('div');
+        titleRow.className = 'projectTitleLink';
+        const title = document.createElement('h3');
+        if (project.viewHref) {
+            const link = document.createElement('a');
+            link.href = project.viewHref;
+            link.textContent = project.title;
+            title.append(link);
+        } else title.textContent = project.title;
+        titleRow.append(title);
+        const description = document.createElement('p');
+        description.className = 'cardDescription';
+        description.textContent = project.description || '';
+        const footer = document.createElement('div');
+        footer.className = 'cardFooter';
+        const tags = document.createElement('div');
+        tags.className = 'tags';
+        for (const value of (project.tags || []).slice(0, 3)) {
+            const tag = document.createElement('span');
+            tag.textContent = value;
+            tags.append(tag);
+        }
+        const update = getProjectLatestUpdate(project);
+        if (update?.display) article.title = `Updated ${update.display}`;
+        footer.append(tags);
+        body.append(meta, titleRow, description, footer);
+        article.append(coverLink, body);
+        fragment.append(article);
+    }
+    grid.replaceChildren(fragment);
 }
 
 export async function initProjectsGrid() {
-    const gridElement = document.getElementById("projectsGrid");
-    if (!gridElement) return;
-
+    const grid = document.getElementById('projectsGrid');
+    if (!grid) return;
     try {
         const projects = await loadProjectsData();
-        const sortedProjects = sortProjectsByLatestUpdate(projects);
-
-        renderProjectCards(gridElement, sortedProjects);
+        renderProjectCards(grid, sortProjectsByLatestUpdate(projects));
         updateProjectsStat(projects);
+        grid.setAttribute('aria-busy', 'false');
     } catch (error) {
         console.error(error);
-        gridElement.innerHTML = '<p class="muted smallText">Could not load projects.</p>';
+        grid.setAttribute('aria-busy', 'false');
+        const message = document.createElement('div');
+        message.className = 'projectError';
+        message.innerHTML = '<h3>Projects couldn’t load.</h3><p>Check your connection and try again.</p><button class="btn" type="button">Try again</button>';
+        message.querySelector('button').addEventListener('click', async () => {
+            grid.setAttribute('aria-busy', 'true');
+            await initProjectsGrid();
+            grid.dispatchEvent(new Event('projects-reloaded'));
+        });
+        grid.replaceChildren(message);
+        const count = document.getElementById('projectCount');
+        if (count) count.textContent = 'Project library unavailable';
     }
 }

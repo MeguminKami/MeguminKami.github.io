@@ -4,12 +4,7 @@
 @import "./base/layout.css";
 
 @import "./components/navigation.css";
-@import "./components/hero.css";
 @import "./components/buttons.css";
-@import "./components/filters.css";
-@import "./components/cards.css";
-@import "./components/about.css";
-@import "./components/ai-credits.css";
 @import "./components/footer.css";
 @import "./components/modal.css";
 @import "./components/project-shell.css";
@@ -33,3 +28,7 @@
 @import "./pages/simulation.css";
 @import "./pages/terminal-games.css";
 @import "./pages/batalha-naval-rpg.css";
+
+@import "./portfolio.css";
+@import "./components/thesis-diagram.css";
+@import "../assets/motion/motion.css";

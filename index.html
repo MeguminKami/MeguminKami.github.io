@@ -1,234 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-motion>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of João Ferreira - Researcher and Developer specializing in neuroscience tools, hardware systems, and software applications.">
-    <meta name="theme-color" content="#1a1f2e">
-    <title>Portfolio — João Ferreira</title>
+    <meta name="description" content="João Ferreira’s engineering portfolio. Explore automation systems, simulation tools, electronics, and software built in Porto, Portugal.">
+    <meta name="theme-color" content="#f6f3ef">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <meta property="og:title" content="João Ferreira — Automation & software">
+    <meta property="og:description" content="Engineering systems. Making things work. Projects in automation, simulation, software, and electronics.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/site/share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>João Ferreira — Automation & software</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/site/mark.svg">
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles/main.css">
+    <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body>
-<div class="bgGlow"></div>
-
+<body class="portfolioHome light">
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="wrap">
-    <!-- Navigation -->
     <div id="siteHeader" class="siteHeader"></div>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <div>
-            <h1>
-                Developer of <span class="grad">automated systems</span>,
-                <span class="grad2">creative software</span> and
-                <span class="grad">DIY electronic projects</span>,
-                and passionate about creating smart factories in <span class="grad">industrial automation</span>.
-            </h1>
-            <p class="lead" style="margin-bottom: 1.5rem;">
-                Repetition calls for automation!
-                What I enjoy most is taking boring, repetitive tasks and transforming them into something clean, reliable, and automated.
-                Since September 2024, I have been a Scholarship Holder
-                at Center for Robotics and Autonomous Systems INESC-TEC @ FEUP.
-                In 2025 I developed my Master's thesis at Bosch Ovar.
-            </p>
-        </div>
-
-        <div class="heroCard">
-            <div class="heroCardTop">
-                <span class="dot dot1"></span>
-                <span class="dot dot2"></span>
-                <span class="dot dot3"></span>
-                <span class="mono">~/stats</span>
-            </div>
-            <div class="heroCardBody">
-                <div class="stat">
-                    <div class="statN grad" data-stat="projects">X</div>
-                    <div class="statL">Projects</div>
-                </div>
-                <div class="stat">
-                    <div class="statN grad" data-stat="articles">1</div>
-                    <div class="statL">Articles</div>
-                </div>
-                <div class="mini">
-                    <div class="miniRow">
-                        <span class="k">Main Skills</span>
-                        <span class="v">Python, C++, IEC 61131-3</span>
-                    </div>
-                    <div class="miniRow">
-                        <span class="k">Focus</span>
-                        <span class="v">Industrial Automation</span>
-                    </div>
-                    <div class="miniRow">
-                        <span class="k">Location</span>
-                        <span class="v">Porto, Portugal</span>
-                    </div>
+    <main id="main">
+        <section class="hero homeHero" data-enter aria-labelledby="hero-title">
+            <div class="heroIntroduction">
+                <h1 id="hero-title">Engineering systems.<br>Making things work.</h1>
+                <div class="heroSummary">
+                    <p>I’m João, an electrical and computer engineer in Porto. I build automation systems, practical software, and the occasional side project.</p>
+                    <a class="textLink" href="#projects">Explore projects <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a>
                 </div>
             </div>
-        </div>
-    </header>
-
-    <div class="chips">
-        <h2>Hard Skills</h2>
-        <p>Proficiency in coding languages, communication protocols, hardware design, and engineering standards.</p>
-        <span class="chipPrimary">IEC 61131-3</span>
-        <span class="chipPrimary">Python</span>
-        <span class="chip">Modbus</span>
-        <span class="chip">C/C++</span>
-        <span class="chip">Arduino</span>
-        <span class="chip">KiCad</span>
-        <span class="chip">PHP</span>
-        <span class="chip">HTML</span>
-        <span class="chipTertiary">Java Script</span>
-        <span class="chipTertiary">CANopen</span>
-    </div>
-    <div class="chips">
-        <h2>Soft Skills</h2>
-        <p>Interpersonal attributes focused on critical thinking, effective communication, and collaborative problem-solving.</p>
-        <span class="chipPrimary">Fluent in English</span>
-        <span class="chipPrimary">Drive for Automation</span>
-        <span class="chipPrimary">Communication</span>
-        <span class="chip">Problem-Solving</span>
-        <span class="chip">Critical Thinking</span>
-        <span class="chip">Team Collaboration</span>
-        <span class="chip">Adaptability</span>
-
-
-    </div>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="sectionTitle">
-            <div>
-                <h2>Featured Projects</h2>
-                <p>Here you can find my portfolio of projects! Mostly of them done on university program.</p>
+            <a class="heroFeature" href="/projects/simulation-framework/" aria-label="Read the Simulation Framework case study">
+                <div class="featureCopy">
+                    <h2>Before the factory floor.</h2>
+                    <span class="featureType">Master’s thesis / 2025</span>
+                    <p>A simulation framework for exploring human–machine collaboration at Bosch Ovar.</p>
+                    <span class="featureAction">Explore the case study <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+                </div>
+                <div class="thesisDiagram" role="img" aria-label="Production flows, measured timings, people and machines feed a discrete-event simulation. Test layout, staffing and automation scenarios, then compare throughput, cycle time, utilization and costs.">
+                    <div class="diagramHeading"><span>Model the line.</span><span>Explore the possibilities.</span></div>
+                    <div class="diagramFlow" aria-hidden="true">
+                        <div class="diagramInputs">
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="6" height="6" rx="1"/><rect x="15" y="14" width="6" height="6" rx="1"/><path d="M9 7h9v7M6 10v7h9"/></svg>Production flows</span>
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v5l3 2M9 2h6"/></svg>Measured timings</span>
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><circle cx="7" cy="6" r="3"/><path d="M2 19v-5a5 5 0 0 1 10 0v5M16 5h5v14h-5zM18 9h1m-1 4h1"/></svg>People &amp; machines</span>
+                        </div>
+                        <div class="diagramEngine">
+                            <svg class="engineSchematic" viewBox="0 0 200 160">
+                                <g class="engineOrbit"><ellipse cx="100" cy="86" rx="86" ry="45"/><ellipse cx="100" cy="86" rx="66" ry="34"/></g>
+                                <path class="engineBase" d="m40 86 60-33 60 33-60 34Z"/>
+                                <path class="engineChip" d="m61 66 39-21 39 21v29l-39 21-39-21Z"/>
+                                <path class="engineFace" d="m61 66 39 22 39-22M100 88v28"/>
+                                <path class="engineTop" d="m77 65 23-12 23 12-23 13Z"/>
+                                <g class="enginePins"><path d="m44 75 13 7m-13 3 13 7m-13 3 13 7m86-20 13-7m-13 17 13-7m-13 17 13-7M84 43l-9-5m25-3v-8m16 16 9-5"/></g>
+                                <circle class="engineSignal" cx="100" cy="27" r="3"/>
+                            </svg>
+                            <strong>Simulate scenarios</strong>
+                            <span>Layout / Staffing / Automation</span>
+                        </div>
+                        <div class="diagramOutputs">
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><path d="M3 19h18M5 15l4-5 5 3 6-9M16 4h4v4"/></svg>Throughput</span>
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><path d="M20 8a8 8 0 1 0 0 9M20 3v5h-5M12 8v5l3 2"/></svg>Cycle time</span>
+                            <span class="diagramNode"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m5 7H2"/></svg>Utilization &amp; cost</span>
+                        </div>
+                    </div>
+                    <div class="diagramCaption"><span class="diagramSignal"></span>Test changes digitally. Compare before committing.</div>
+                </div>
+            </a>
+            <div class="heroFoot"><span>Automation, software &amp; a little curiosity.</span><span>Porto, Portugal <span class="locationDot" aria-hidden="true"></span></span></div>
+        </section>
+        <section id="projects" class="projectLibrary" aria-labelledby="projects-title">
+            <div class="libraryHeading"><h2 id="projects-title">The project shelf.</h2><p>Research, useful tools, and things built to learn.</p></div>
+            <div class="libraryTools">
+                <div class="filters" role="group" aria-label="Filter projects by technology" id="technologyFilters"><button class="pill isActive" data-filter="all" aria-pressed="true">All projects</button></div>
+                <div class="librarySearch"><label for="projectSearch">Search projects</label><div class="searchField"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="projectSearch" type="search" placeholder="Name or technology" autocomplete="off"></div></div>
             </div>
-        </div>
-
-        <div class="filters" role="group" aria-label="Filter projects by technology">
-            <button class="pill isActive" data-filter="all">All</button>
-            <button class="pill" data-filter="python">Python</button>
-            <button class="pill" data-filter="c-cpp">C/C++</button>
-            <button class="pill" data-filter="plc">PLC Programming</button>
-            <button class="pill" data-filter="arduino">Arduino</button>
-            <button class="pill" data-filter="php">PHP</button>
-            <button class="pill" data-filter="js">JavaScript</button>
-            <button class="pill" data-filter="article">Articles</button>
-            <button class="pill" data-filter="reports">Reports</button>
-        </div>
-
-        <div class="filters" role="group" aria-label="Filter projects by status">
-            <button class="pill status-pill isActive" data-status="all">All Status</button>
-            <button class="pill status-pill" data-status="complete">Complete</button>
-            <button class="pill status-pill" data-status="in-progress">In Progress</button>
-            <button class="pill status-pill" data-status="paused">Paused</button>
-            <button class="pill status-pill" data-status="incomplete">Incomplete</button>
-            <button class="pill status-pill" data-status="to-be-started">To Be Started</button>
-        </div>
-
-        <div class="grid" id="projectsGrid"></div>
-
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="sectionTitle">
-            <h2>About Me</h2>
-        </div>
-        <div class="aboutGrid">
-            <div class="panel">
-                <h3 class="panelTitle">Background</h3>
-                <p class="muted smallText">
-                    I recently completed my Master's in Electrical and Computer Engineering at FEUP. Over the last few years, I have built my experience through both academic and applied work, especially in robotics and industrial contexts.
-                </p>
-                <p class="muted smallText">
-                    I have almost two years of research experience in robotics, mainly focused on system automation and its application in the lithium battery field. I also spent six months at Bosch in Ovar, where I developed a simulation tool, which gave me valuable experience working in an industrial environment and contributing to practical engineering solutions.
-                </p>
-            </div>
-            <div class="panel">
-                <h3 class="panelTitle">Research Focus</h3>
-                <p class="muted smallText">
-                    My main interest is in PLC programming and industrial automation, which is the area I want to continue developing professionally. What motivates me most is the possibility of simplifying processes, improving efficiency, and creating reliable control solutions for real industrial systems.
-                </p>
-                <p class="muted smallText">
-                    Although most of my previous experience has been in robotics research and simulation rather than direct PLC work, that path strengthened my interest in automation and confirmed that this is the field where I want to grow.
-                </p>
-            </div>
-            <div class="panel">
-                <h3 class="panelTitle">Technical Skills</h3>
-                <p class="muted smallText">
-                    My technical background includes experience in automation systems, robotics, simulation, and control-oriented development. I have expertise in IEC 61131-3 programming in CODESYS and C programming for PLC control, and I am especially interested in applying these skills in industrial automation contexts.
-                </p>
-                <p class="muted smallText">
-                    Even though I have not yet had the opportunity to work in a role fully centered on PLC programming, In addition I have a large portfolio of projects in Python, C++, and Arduino, which demonstrates my ability to learn new technologies and apply them effectively.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- AI Credits Section -->
-    <section class="section aiCredits" aria-labelledby="aiCreditsTitle">
-        <div class="aiCreditsInner">
-            <div class="aiCreditsLeft">
-                <h2 id="aiCreditsTitle" class="aiCreditsHeading">Built with <span class="grad">AI assistance</span></h2>
-            </div>
-            <p class="aiCreditsText">
-                Brainstorming, code assistance &amp; writing refinement via
-                <a class="aiChip" href="https://openai.com/chatgpt" target="_blank" rel="noopener noreferrer" aria-label="Open GPT website">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>
-                    GPT Image Creation
-                </a>
-                <a class="aiChip" href="https://claude.ai" target="_blank" rel="noopener noreferrer" aria-label="Open Claude website">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg>
-                    Claude
-                </a>
-                <a class="aiChip" href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer" aria-label="Open Codex website">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>
-                    Codex
-                </a>
-                <a class="aiChip" href="https://www.deepl.com/write" target="_blank" rel="noopener noreferrer" aria-label="Open DeepL Write website">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.907 4.93953 12.68543.18573a1.3577 1.3577 0 0 0-1.3709 0L3.09298 4.9565a1.3766 1.3766 0 0 0-.68639 1.18233v9.52646a1.3766 1.3766 0 0 0 .68639 1.19363l8.22157 4.75946.06223.03583 4.04856 2.3458-.01131-2.06106.0075-1.1446.0038.01885v-.38467c0-.23006.1188-.43371.29605-.56005l.264-.15086.12633-.06977h-.0075l4.80283-2.7795a1.3803 1.3803 0 0 0 .68639-1.19551V6.13505a1.3803 1.3803 0 0 0-.68642-1.19552m-9.85269 9.68863a1.4275 1.4275 0 0 1-.39976 1.3841 1.4086 1.4086 0 0 1-1.97054 0 1.4199 1.4199 0 0 1 0-2.06294 1.4086 1.4086 0 0 1 2.0422.07543l3.32822-1.91585.6864.38656zm5.77019-2.41367a1.4086 1.4086 0 0 1-1.97054 0 1.4256 1.4256 0 0 1-.3696-1.47837l-.0132.0075-3.7525-2.1723-.05657.05656a1.4086 1.4086 0 0 1-1.97053 0 1.4199 1.4199 0 0 1 0-2.06293 1.4086 1.4086 0 0 1 1.97242 0c.3941.37713.52422.91832.39033 1.40672l3.7808 2.20059.01886-.01886a1.4086 1.4086 0 0 1 1.97242 0 1.42746 1.42746 0 0 1 0 2.06105z"/></svg>
-                    DeepWrite
-                </a>
-                but all decisions &amp; implementation by <strong>João Ferreira</strong>.
-            </p>
-
-            <p class="aiCreditsText">
-                This website was built with the help of AI and that is part of the experiment and fun. AI is a great tool for testing ideas, speeding up the coding process, and adding a bit of fun to lighter projects. But when it comes to original thought, real creativity, and meaningful content, it still cannot replace a human mind.
-            </p>
-
-            <p class="aiCreditsText">
-                That is why my work stays at the center of everything here. Eventhough sometimes I used AI to help to fully develop applications, I made sure to review, edit, and guide every step of the process. 
-            </p>
-
-            <p class="aiCreditsText">
-                Furthermore for important projects, I prefer to guide it myself using AI as an assitante to create code snippets, brainstorm ideas, and to refine functions and methods. I find that this way I can maintain full control over the quality and direction of the work, while still benefiting from AI's ability to speed up certain tasks and provide inspiration.
-            </p>
-        </div>
-    </section>
-
-    <!-- Contact / Footer -->
+            <div class="libraryMeta"><p id="projectCount" role="status" aria-live="polite">Loading projects…</p><label class="statusFilter" for="projectStatus">Status <select id="projectStatus"><option value="all">All statuses</option></select></label></div>
+            <div class="grid" id="projectsGrid" aria-busy="true"></div>
+            <div id="projectEmpty" class="projectEmpty" hidden><h3>No projects found.</h3><p>Try a different search or clear the filters.</p><button class="btn" id="resetFilters" type="button">Clear filters</button></div>
+            <noscript><p>Enable JavaScript to browse the full library. You can still read the <a href="/projects/simulation-framework/">Simulation Framework</a>, <a href="/projects/led-controller/">LED Controller</a>, and <a href="/projects/terminal-games/">Terminal Games</a> case studies.</p></noscript>
+        </section>
+        <section id="about" class="aboutSection" aria-labelledby="about-title">
+            <div class="aboutIntro"><h2 id="about-title">Curiosity, put to work.</h2><p class="aboutLead">I like understanding how things work. Then finding a way to make them work better.</p><p>My background is in Electrical and Computer Engineering at FEUP. Research at INESC TEC took me into robotics and automation for lithium battery systems. At Bosch Ovar, I developed my master’s thesis around production-line simulation.</p><p>Industrial automation is where I want to keep growing, especially PLC programming and reliable control systems. Outside that, I build small tools, experiment with electronics, and learn by making.</p><a class="textLink" href="https://www.linkedin.com/in/autojoaoferreira/" target="_blank" rel="noopener noreferrer">More about my background <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+            <div class="expertise"><h3>What I work with</h3><dl><div><dt>Automation &amp; control</dt><dd>IEC 61131-3, CODESYS, Modbus, CANopen</dd></div><div><dt>Software &amp; simulation</dt><dd>Python, C/C++, system modelling</dd></div><div><dt>Electronics &amp; hardware</dt><dd>ESP32, Arduino, KiCad</dd></div><div><dt>Web applications</dt><dd>JavaScript, HTML/CSS, PHP</dd></div></dl><div class="aboutNote"><span class="noteMark" aria-hidden="true">jf.</span><p>Repetition calls for automation.<br>That’s usually where I start.</p></div></div>
+        </section>
+    </main>
     <div id="siteFooter" class="siteFooter"></div>
 </div>
-
-<!-- Modal for Quick Preview -->
-<dialog id="modal" class="modal">
-    <div class="modalInner">
-        <button id="closeBtn" class="close" aria-label="Close modal">✕</button>
-        <div class="modalHead">
-            <h2 id="mTitle">Project Title</h2>
-            <p id="mSub" class="muted smallText">Category</p>
-        </div>
-        <img id="mImg" class="modalImg" src="" alt="" loading="lazy">
-        <div id="videoWrap" class="videoWrap">
-            <iframe id="mVideo" src="" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <p id="mDesc" class="modalDesc"></p>
-        <div class="modalActions">
-            <button class="btn" type="button" data-modal-close>Close</button>
-        </div>
-    </div>
-</dialog>
-
 <script type="module" src="/scripts/main.js"></script>
 </body>
 </html>

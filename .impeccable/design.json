@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T15:20:08.872110+00:00",
+  "title": "Design System: João Ferreira Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "displayName": "Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0161 301.4)",
+          "oklch(0.260 0.0215 301.4)",
+          "oklch(0.380 0.0215 301.4)",
+          "oklch(0.500 0.0215 301.4)",
+          "oklch(0.620 0.0215 301.4)",
+          "oklch(0.740 0.0215 301.4)",
+          "oklch(0.860 0.0150 301.4)",
+          "oklch(0.950 0.0054 301.4)"
+        ]
+      },
+      "bg-alt": {
+        "displayName": "Bg Alt",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0214 302.8)",
+          "oklch(0.260 0.0285 302.8)",
+          "oklch(0.380 0.0285 302.8)",
+          "oklch(0.500 0.0285 302.8)",
+          "oklch(0.620 0.0285 302.8)",
+          "oklch(0.740 0.0285 302.8)",
+          "oklch(0.860 0.0199 302.8)",
+          "oklch(0.950 0.0071 302.8)"
+        ]
+      },
+      "surface": {
+        "displayName": "Surface",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0212 302.9)",
+          "oklch(0.260 0.0283 302.9)",
+          "oklch(0.380 0.0283 302.9)",
+          "oklch(0.500 0.0283 302.9)",
+          "oklch(0.620 0.0283 302.9)",
+          "oklch(0.740 0.0283 302.9)",
+          "oklch(0.860 0.0198 302.9)",
+          "oklch(0.950 0.0071 302.9)"
+        ]
+      },
+      "surface-2": {
+        "displayName": "Surface 2",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0247 302.3)",
+          "oklch(0.260 0.0330 302.3)",
+          "oklch(0.380 0.0330 302.3)",
+          "oklch(0.500 0.0330 302.3)",
+          "oklch(0.620 0.0330 302.3)",
+          "oklch(0.740 0.0330 302.3)",
+          "oklch(0.860 0.0231 302.3)",
+          "oklch(0.950 0.0082 302.3)"
+        ]
+      },
+      "text": {
+        "displayName": "Text",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0072 72.7)",
+          "oklch(0.260 0.0097 72.7)",
+          "oklch(0.380 0.0097 72.7)",
+          "oklch(0.500 0.0097 72.7)",
+          "oklch(0.620 0.0097 72.7)",
+          "oklch(0.740 0.0097 72.7)",
+          "oklch(0.860 0.0068 72.7)",
+          "oklch(0.950 0.0024 72.7)"
+        ]
+      },
+      "text-muted": {
+        "displayName": "Text Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0228 310.1)",
+          "oklch(0.260 0.0304 310.1)",
+          "oklch(0.380 0.0304 310.1)",
+          "oklch(0.500 0.0304 310.1)",
+          "oklch(0.620 0.0304 310.1)",
+          "oklch(0.740 0.0304 310.1)",
+          "oklch(0.860 0.0212 310.1)",
+          "oklch(0.950 0.0076 310.1)"
+        ]
+      },
+      "border": {
+        "displayName": "Border",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0301 306.4)",
+          "oklch(0.260 0.0401 306.4)",
+          "oklch(0.380 0.0401 306.4)",
+          "oklch(0.500 0.0401 306.4)",
+          "oklch(0.620 0.0401 306.4)",
+          "oklch(0.740 0.0401 306.4)",
+          "oklch(0.860 0.0281 306.4)",
+          "oklch(0.950 0.0100 306.4)"
+        ]
+      },
+      "chip-bg": {
+        "displayName": "Chip Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0325 303.2)",
+          "oklch(0.260 0.0433 303.2)",
+          "oklch(0.380 0.0433 303.2)",
+          "oklch(0.500 0.0433 303.2)",
+          "oklch(0.620 0.0433 303.2)",
+          "oklch(0.740 0.0433 303.2)",
+          "oklch(0.860 0.0303 303.2)",
+          "oklch(0.950 0.0108 303.2)"
+        ]
+      },
+      "purple": {
+        "displayName": "Purple",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(0.150 0.0890 303.6)",
+          "oklch(0.260 0.1186 303.6)",
+          "oklch(0.380 0.1186 303.6)",
+          "oklch(0.500 0.1186 303.6)",
+          "oklch(0.620 0.1186 303.6)",
+          "oklch(0.740 0.1186 303.6)",
+          "oklch(0.860 0.0830 303.6)",
+          "oklch(0.950 0.0297 303.6)"
+        ]
+      },
+      "peach": {
+        "displayName": "Peach",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(0.150 0.0382 51.3)",
+          "oklch(0.260 0.0509 51.3)",
+          "oklch(0.380 0.0509 51.3)",
+          "oklch(0.500 0.0509 51.3)",
+          "oklch(0.620 0.0509 51.3)",
+          "oklch(0.740 0.0509 51.3)",
+          "oklch(0.860 0.0356 51.3)",
+          "oklch(0.950 0.0127 51.3)"
+        ]
+      },
+      "sand": {
+        "displayName": "Sand",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(0.150 0.0177 82.1)",
+          "oklch(0.260 0.0236 82.1)",
+          "oklch(0.380 0.0236 82.1)",
+          "oklch(0.500 0.0236 82.1)",
+          "oklch(0.620 0.0236 82.1)",
+          "oklch(0.740 0.0236 82.1)",
+          "oklch(0.860 0.0165 82.1)",
+          "oklch(0.950 0.0059 82.1)"
+        ]
+      },
+      "green": {
+        "displayName": "Green",
+        "role": "tertiary",
+        "tonalRamp": [
+          "oklch(0.150 0.0740 128.1)",
+          "oklch(0.260 0.0987 128.1)",
+          "oklch(0.380 0.0987 128.1)",
+          "oklch(0.500 0.0987 128.1)",
+          "oklch(0.620 0.0987 128.1)",
+          "oklch(0.740 0.0987 128.1)",
+          "oklch(0.860 0.0691 128.1)",
+          "oklch(0.950 0.0247 128.1)"
+        ]
+      },
+      "red": {
+        "displayName": "Red",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0624 15.9)",
+          "oklch(0.260 0.0833 15.9)",
+          "oklch(0.380 0.0833 15.9)",
+          "oklch(0.500 0.0833 15.9)",
+          "oklch(0.620 0.0833 15.9)",
+          "oklch(0.740 0.0833 15.9)",
+          "oklch(0.860 0.0583 15.9)",
+          "oklch(0.950 0.0208 15.9)"
+        ]
+      },
+      "accent-blue": {
+        "displayName": "Accent Blue",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0667 305.7)",
+          "oklch(0.260 0.0890 305.7)",
+          "oklch(0.380 0.0890 305.7)",
+          "oklch(0.500 0.0890 305.7)",
+          "oklch(0.620 0.0890 305.7)",
+          "oklch(0.740 0.0890 305.7)",
+          "oklch(0.860 0.0623 305.7)",
+          "oklch(0.950 0.0222 305.7)"
+        ]
+      },
+      "success": {
+        "displayName": "Success",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0636 128.1)",
+          "oklch(0.260 0.0848 128.1)",
+          "oklch(0.380 0.0848 128.1)",
+          "oklch(0.500 0.0848 128.1)",
+          "oklch(0.620 0.0848 128.1)",
+          "oklch(0.740 0.0848 128.1)",
+          "oklch(0.860 0.0593 128.1)",
+          "oklch(0.950 0.0212 128.1)"
+        ]
+      },
+      "warning": {
+        "displayName": "Warning",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0602 76.9)",
+          "oklch(0.260 0.0803 76.9)",
+          "oklch(0.380 0.0803 76.9)",
+          "oklch(0.500 0.0803 76.9)",
+          "oklch(0.620 0.0803 76.9)",
+          "oklch(0.740 0.0803 76.9)",
+          "oklch(0.860 0.0562 76.9)",
+          "oklch(0.950 0.0201 76.9)"
+        ]
+      },
+      "error": {
+        "displayName": "Error",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0588 15.0)",
+          "oklch(0.260 0.0784 15.0)",
+          "oklch(0.380 0.0784 15.0)",
+          "oklch(0.500 0.0784 15.0)",
+          "oklch(0.620 0.0784 15.0)",
+          "oklch(0.740 0.0784 15.0)",
+          "oklch(0.860 0.0549 15.0)",
+          "oklch(0.950 0.0196 15.0)"
+        ]
+      },
+      "info": {
+        "displayName": "Info",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0667 305.7)",
+          "oklch(0.260 0.0890 305.7)",
+          "oklch(0.380 0.0890 305.7)",
+          "oklch(0.500 0.0890 305.7)",
+          "oklch(0.620 0.0890 305.7)",
+          "oklch(0.740 0.0890 305.7)",
+          "oklch(0.860 0.0623 305.7)",
+          "oklch(0.950 0.0222 305.7)"
+        ]
+      },
+      "light-bg": {
+        "displayName": "Light Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0047 75.4)",
+          "oklch(0.260 0.0062 75.4)",
+          "oklch(0.380 0.0062 75.4)",
+          "oklch(0.500 0.0062 75.4)",
+          "oklch(0.620 0.0062 75.4)",
+          "oklch(0.740 0.0062 75.4)",
+          "oklch(0.860 0.0044 75.4)",
+          "oklch(0.950 0.0016 75.4)"
+        ]
+      },
+      "light-bg-alt": {
+        "displayName": "Light Bg Alt",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0111 312.2)",
+          "oklch(0.260 0.0148 312.2)",
+          "oklch(0.380 0.0148 312.2)",
+          "oklch(0.500 0.0148 312.2)",
+          "oklch(0.620 0.0148 312.2)",
+          "oklch(0.740 0.0148 312.2)",
+          "oklch(0.860 0.0103 312.2)",
+          "oklch(0.950 0.0037 312.2)"
+        ]
+      },
+      "light-surface": {
+        "displayName": "Light Surface",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0034 78.3)",
+          "oklch(0.260 0.0045 78.3)",
+          "oklch(0.380 0.0045 78.3)",
+          "oklch(0.500 0.0045 78.3)",
+          "oklch(0.620 0.0045 78.3)",
+          "oklch(0.740 0.0045 78.3)",
+          "oklch(0.860 0.0032 78.3)",
+          "oklch(0.950 0.0011 78.3)"
+        ]
+      },
+      "light-surface-2": {
+        "displayName": "Light Surface 2",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0107 74.4)",
+          "oklch(0.260 0.0143 74.4)",
+          "oklch(0.380 0.0143 74.4)",
+          "oklch(0.500 0.0143 74.4)",
+          "oklch(0.620 0.0143 74.4)",
+          "oklch(0.740 0.0143 74.4)",
+          "oklch(0.860 0.0100 74.4)",
+          "oklch(0.950 0.0036 74.4)"
+        ]
+      },
+      "light-text": {
+        "displayName": "Light Text",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0262 309.5)",
+          "oklch(0.260 0.0349 309.5)",
+          "oklch(0.380 0.0349 309.5)",
+          "oklch(0.500 0.0349 309.5)",
+          "oklch(0.620 0.0349 309.5)",
+          "oklch(0.740 0.0349 309.5)",
+          "oklch(0.860 0.0245 309.5)",
+          "oklch(0.950 0.0087 309.5)"
+        ]
+      },
+      "light-text-muted": {
+        "displayName": "Light Text Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0210 312.9)",
+          "oklch(0.260 0.0280 312.9)",
+          "oklch(0.380 0.0280 312.9)",
+          "oklch(0.500 0.0280 312.9)",
+          "oklch(0.620 0.0280 312.9)",
+          "oklch(0.740 0.0280 312.9)",
+          "oklch(0.860 0.0196 312.9)",
+          "oklch(0.950 0.0070 312.9)"
+        ]
+      },
+      "light-border": {
+        "displayName": "Light Border",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0126 322.7)",
+          "oklch(0.260 0.0168 322.7)",
+          "oklch(0.380 0.0168 322.7)",
+          "oklch(0.500 0.0168 322.7)",
+          "oklch(0.620 0.0168 322.7)",
+          "oklch(0.740 0.0168 322.7)",
+          "oklch(0.860 0.0117 322.7)",
+          "oklch(0.950 0.0042 322.7)"
+        ]
+      },
+      "light-chip-bg": {
+        "displayName": "Light Chip Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0154 311.1)",
+          "oklch(0.260 0.0206 311.1)",
+          "oklch(0.380 0.0206 311.1)",
+          "oklch(0.500 0.0206 311.1)",
+          "oklch(0.620 0.0206 311.1)",
+          "oklch(0.740 0.0206 311.1)",
+          "oklch(0.860 0.0144 311.1)",
+          "oklch(0.950 0.0051 311.1)"
+        ]
+      },
+      "light-accent-blue": {
+        "displayName": "Light Accent Blue",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0823 306.9)",
+          "oklch(0.260 0.1097 306.9)",
+          "oklch(0.380 0.1097 306.9)",
+          "oklch(0.500 0.1097 306.9)",
+          "oklch(0.620 0.1097 306.9)",
+          "oklch(0.740 0.1097 306.9)",
+          "oklch(0.860 0.0768 306.9)",
+          "oklch(0.950 0.0274 306.9)"
+        ]
+      },
+      "light-success": {
+        "displayName": "Light Success",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0572 132.2)",
+          "oklch(0.260 0.0763 132.2)",
+          "oklch(0.380 0.0763 132.2)",
+          "oklch(0.500 0.0763 132.2)",
+          "oklch(0.620 0.0763 132.2)",
+          "oklch(0.740 0.0763 132.2)",
+          "oklch(0.860 0.0534 132.2)",
+          "oklch(0.950 0.0191 132.2)"
+        ]
+      },
+      "light-warning": {
+        "displayName": "Light Warning",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0611 76.1)",
+          "oklch(0.260 0.0815 76.1)",
+          "oklch(0.380 0.0815 76.1)",
+          "oklch(0.500 0.0815 76.1)",
+          "oklch(0.620 0.0815 76.1)",
+          "oklch(0.740 0.0815 76.1)",
+          "oklch(0.860 0.0571 76.1)",
+          "oklch(0.950 0.0204 76.1)"
+        ]
+      },
+      "light-error": {
+        "displayName": "Light Error",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0756 16.4)",
+          "oklch(0.260 0.1007 16.4)",
+          "oklch(0.380 0.1007 16.4)",
+          "oklch(0.500 0.1007 16.4)",
+          "oklch(0.620 0.1007 16.4)",
+          "oklch(0.740 0.1007 16.4)",
+          "oklch(0.860 0.0705 16.4)",
+          "oklch(0.950 0.0252 16.4)"
+        ]
+      },
+      "light-info": {
+        "displayName": "Light Info",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0823 306.9)",
+          "oklch(0.260 0.1097 306.9)",
+          "oklch(0.380 0.1097 306.9)",
+          "oklch(0.500 0.1097 306.9)",
+          "oklch(0.620 0.1097 306.9)",
+          "oklch(0.740 0.1097 306.9)",
+          "oklch(0.860 0.0768 306.9)",
+          "oklch(0.950 0.0274 306.9)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0000 89.9)",
+          "oklch(0.260 0.0000 89.9)",
+          "oklch(0.380 0.0000 89.9)",
+          "oklch(0.500 0.0000 89.9)",
+          "oklch(0.620 0.0000 89.9)",
+          "oklch(0.740 0.0000 89.9)",
+          "oklch(0.860 0.0000 89.9)",
+          "oklch(0.950 0.0000 89.9)"
+        ]
+      },
+      "purple-hover": {
+        "displayName": "Purple Hover",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0893 304.3)",
+          "oklch(0.260 0.1190 304.3)",
+          "oklch(0.380 0.1190 304.3)",
+          "oklch(0.500 0.1190 304.3)",
+          "oklch(0.620 0.1190 304.3)",
+          "oklch(0.740 0.1190 304.3)",
+          "oklch(0.860 0.0833 304.3)",
+          "oklch(0.950 0.0298 304.3)"
+        ]
+      },
+      "stage-secondary": {
+        "displayName": "Stage Secondary",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0206 309.2)",
+          "oklch(0.260 0.0274 309.2)",
+          "oklch(0.380 0.0274 309.2)",
+          "oklch(0.500 0.0274 309.2)",
+          "oklch(0.620 0.0274 309.2)",
+          "oklch(0.740 0.0274 309.2)",
+          "oklch(0.860 0.0192 309.2)",
+          "oklch(0.950 0.0069 309.2)"
+        ]
+      },
+      "artifact-paper": {
+        "displayName": "Artifact Paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0133 73.1)",
+          "oklch(0.260 0.0177 73.1)",
+          "oklch(0.380 0.0177 73.1)",
+          "oklch(0.500 0.0177 73.1)",
+          "oklch(0.620 0.0177 73.1)",
+          "oklch(0.740 0.0177 73.1)",
+          "oklch(0.860 0.0124 73.1)",
+          "oklch(0.950 0.0044 73.1)"
+        ]
+      },
+      "artifact-caption": {
+        "displayName": "Artifact Caption",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0319 310.9)",
+          "oklch(0.260 0.0425 310.9)",
+          "oklch(0.380 0.0425 310.9)",
+          "oklch(0.500 0.0425 310.9)",
+          "oklch(0.620 0.0425 310.9)",
+          "oklch(0.740 0.0425 310.9)",
+          "oklch(0.860 0.0297 310.9)",
+          "oklch(0.950 0.0106 310.9)"
+        ]
+      },
+      "cover-lilac": {
+        "displayName": "Cover Lilac",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0164 309.5)",
+          "oklch(0.260 0.0219 309.5)",
+          "oklch(0.380 0.0219 309.5)",
+          "oklch(0.500 0.0219 309.5)",
+          "oklch(0.620 0.0219 309.5)",
+          "oklch(0.740 0.0219 309.5)",
+          "oklch(0.860 0.0153 309.5)",
+          "oklch(0.950 0.0055 309.5)"
+        ]
+      },
+      "cover-peach": {
+        "displayName": "Cover Peach",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0261 45.5)",
+          "oklch(0.260 0.0348 45.5)",
+          "oklch(0.380 0.0348 45.5)",
+          "oklch(0.500 0.0348 45.5)",
+          "oklch(0.620 0.0348 45.5)",
+          "oklch(0.740 0.0348 45.5)",
+          "oklch(0.860 0.0243 45.5)",
+          "oklch(0.950 0.0087 45.5)"
+        ]
+      },
+      "cover-green": {
+        "displayName": "Cover Green",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(0.150 0.0170 126.2)",
+          "oklch(0.260 0.0227 126.2)",
+          "oklch(0.380 0.0227 126.2)",
+          "oklch(0.500 0.0227 126.2)",
+          "oklch(0.620 0.0227 126.2)",
+          "oklch(0.740 0.0227 126.2)",
+          "oklch(0.860 0.0159 126.2)",
+          "oklch(0.950 0.0057 126.2)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Exhibition statement",
+        "purpose": "Main homepage introduction; responsive overrides documented in DESIGN.md."
+      },
+      "case-study-heading": {
+        "displayName": "Case-study section heading",
+        "purpose": "Top-ruled full-width case-study sections."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ambient",
+        "value": "0 16px 48px rgb(0 0 0 / 18%)",
+        "purpose": "Retained shared theme token; open portfolio cards and modal remain flat."
+      },
+      {
+        "name": "ambient-small",
+        "value": "0 6px 18px rgb(0 0 0 / 12%)",
+        "purpose": "Retained supporting component depth."
+      },
+      {
+        "name": "ambient-light",
+        "value": "0 16px 48px rgb(48 38 56 / 8%)",
+        "purpose": "Light-theme shared shadow."
+      },
+      {
+        "name": "ambient-small-light",
+        "value": "0 6px 18px rgb(48 38 56 / 6%)",
+        "purpose": "Light-theme supporting shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Shared UI easing"
+      },
+      {
+        "name": "hover-in",
+        "value": "150ms",
+        "purpose": "Pointer feedback"
+      },
+      {
+        "name": "hover-out",
+        "value": "120ms",
+        "purpose": "Pointer exit"
+      },
+      {
+        "name": "press",
+        "value": "90ms",
+        "purpose": "Press feedback"
+      },
+      {
+        "name": "image",
+        "value": "600ms",
+        "purpose": "Artifact zoom"
+      },
+      {
+        "name": "hero-text",
+        "value": "700ms",
+        "purpose": "One-time entrance"
+      },
+      {
+        "name": "hero-ease",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Entrance settling"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "large-hero-min",
+        "value": "1600px"
+      },
+      {
+        "name": "tools-wrap",
+        "value": "1100px"
+      },
+      {
+        "name": "intro-stack",
+        "value": "800px"
+      },
+      {
+        "name": "mobile-chrome",
+        "value": "700px"
+      },
+      {
+        "name": "single-column",
+        "value": "600px"
+      },
+      {
+        "name": "compact-brand",
+        "value": "359px"
+      }
+    ],
+    "rampPolicy": "Synthesized OKLCH preview ramps only; do not introduce these as approved shipping tokens.",
+    "media": {
+      "projectThumbnails": {
+        "loading": "lazy",
+        "srcset": "Optional cover.srcset; current WebP variants at 480w and 800w where source width allows, plus original.",
+        "sizes": "(max-width: 600px) 85vw, (min-width: 1440px) 560px, 42vw",
+        "fallback": "cover.image remains required when an image is supplied; projects without srcset continue to render."
+      },
+      "caseStudyOpening": {
+        "layout": "All projectArticle projectHero headers use one flexible text column.",
+        "decorativeMedia": "projectHeroMedia is hidden; generated badges no longer appear in the opening. Actual project evidence remains inside the article.",
+        "favicon": "All eight case studies use /assets/site/mark.svg."
+      },
+      "featureStageHierarchy": "Heading first, thesis/year metadata below, then description and case-study action; actual simulation UI occupies the artifact window."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "44px action using the shared palette.",
+      "html": "<button class=\"ds-btn-primary\">View project</button>",
+      "css": ".ds-btn-primary {font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:650;cursor:pointer;background:var(--purple);color:#fff;border:1px solid var(--purple);}.ds-btn-primary:hover {background:#68458e;color:#fff;}.ds-btn-primary:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "44px action using the shared palette.",
+      "html": "<button class=\"ds-btn-secondary\">View project</button>",
+      "css": ".ds-btn-secondary {font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:650;cursor:pointer;background:transparent;color:var(--accent-blue);border:1px solid var(--accent-blue);}.ds-btn-secondary:hover {background:var(--surface-2);color:var(--text);}.ds-btn-secondary:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }"
+    },
+    {
+      "name": "Project search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Labelled search for the project shelf.",
+      "html": "<label class=\"ds-search\">Search projects<input type=\"search\" placeholder=\"Search projects\"></label>",
+      "css": ".ds-search{font-family:Manrope,sans-serif;display:block;color:var(--text-muted);font-size:12px}.ds-search input{display:block;margin-top:8px;width:100%;min-height:46px;background:transparent;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font:13px Manrope,sans-serif}.ds-search input::placeholder{color:var(--text-muted)}.ds-search input:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }"
+    },
+    {
+      "name": "Category filter",
+      "kind": "chip",
+      "refersTo": "filter-active",
+      "description": "Selected category capsule; application owns pressed state.",
+      "html": "<button class=\"ds-pill\" aria-pressed=\"true\">All projects</button>",
+      "css": ".ds-pill{font-family:Manrope,sans-serif;min-height:44px;padding:8px 16px;border:1px solid transparent;border-radius:24px;font-size:13px;font-weight:650;background:var(--purple);color:#fff;cursor:pointer}.ds-pill:hover{background:#68458e}.ds-pill:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }"
+    },
+    {
+      "name": "Shared navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Quiet links within shared header chrome.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Portfolio\"><a href=\"#projects\">Projects</a><a href=\"#about\">About</a><a href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-nav{font-family:Manrope,sans-serif;display:flex;flex-wrap:wrap;gap:36px;border-bottom:1px solid var(--border)}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--text);text-decoration:none}.ds-nav a:last-child,.ds-nav a:hover{color:var(--accent-blue)}.ds-nav a:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }"
+    },
+    {
+      "name": "Project shelf card",
+      "kind": "card",
+      "refersTo": "project-cover",
+      "description": "Open layout with 12px technology tags; production real screenshots load lazily with optional responsive WebP sources.",
+      "html": "<article class=\"ds-card\"><a class=\"ds-cover\" href=\"#project\">Project artifact</a><p class=\"ds-category\">Simulation</p><h3><a href=\"#project\">Assembly-line model</a></h3><p class=\"ds-description\">Read the project case study.</p></article>",
+      "css": ".ds-card{font-family:Manrope,sans-serif;color:var(--text)}.ds-cover{display:grid;place-items:center;aspect-ratio:1.65;background:var(--sand);color:#302638;border-radius:14px;text-decoration:none;padding:32px}.ds-category{font-size:12px;color:var(--text-muted);margin:24px 0 12px}.ds-card h3{font-size:26px;font-weight:650;letter-spacing:-.025em;margin:0}.ds-card h3 a{color:inherit;text-decoration:none}.ds-card a:hover{color:var(--accent-blue)}.ds-card a:focus-visible { outline:2px solid var(--accent-blue); outline-offset:5px; }.ds-description{font-size:14px;line-height:1.75;color:var(--text-muted);margin:12px 0 0}"
+    },
+    {
+      "name": "Case-study section",
+      "kind": "custom",
+      "refersTo": "case-study-section",
+      "description": "Open full-width article section. Keep diagrams and UI cards inside; omit redundant emoji icons and eyebrows.",
+      "html": "<section class=\"ds-case-section\"><h2>Overview</h2><p>Project evidence and explanation.</p><a href=\"#details\">Read details</a></section>",
+      "css": ".ds-case-section{font-family:Manrope,sans-serif;background:transparent;color:var(--text);border:0;border-top:1px solid var(--border);border-radius:0;padding:48px 0;box-shadow:none}.ds-case-section h2{font-size:clamp(26px,2.5vw,36px);font-weight:600;letter-spacing:-.025em;line-height:1.2;margin:0 0 24px}.ds-case-section p{max-width:80ch;font-size:14px;line-height:1.8;margin:0}.ds-case-section a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-blue);font-size:14px}.ds-case-section a:hover{text-decoration:underline}.ds-case-section a:focus-visible{outline:2px solid var(--accent-blue);outline-offset:4px}@media(max-width:600px){.ds-case-section{padding-block:32px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Engineering exhibition catalogue",
+    "overview": "An engineering exhibition catalogue places working artifacts ahead of self-description. The atmosphere is calm, precise and approachable: oversized Manrope typography, a muted purple display plinth, and an open shelf of project evidence.\n\nThis documents the current code-led build, not an approved visual comp. The homepage and existing case studies share chrome, palette and controls; project content and embedded demos retain their factual identity.\n\nOwner correction: restore original project thumbnails under assets/projects/<slug>/thumbnail.png (SVG for diagrams), visible section icons and original social brand icons. Keep jf. All ten projects have individual pages.\n\nThe thesis feature now uses a futuristic capability diagram: model inputs feed scenario simulation and operational/cost outputs. It replaces the hero screenshot only and stacks vertically on mobile.",
+    "keyCharacteristics": [
+      "Real screenshots and diagrams as evidence.",
+      "Warm material colours with restrained status accents.",
+      "Open cards, clear hierarchy and a growing searchable library."
+    ],
+    "rules": [],
+    "dos": [
+      "Do use the shared theme tokens and self-hosted Manrope.",
+      "Do preserve real project evidence, routes, statuses and contact details.",
+      "Do keep the project library content-driven as projects are added.",
+      "Do preserve visible keyboard focus, readable content and reduced-motion behaviour."
+    ],
+    "donts": [
+      "Don't invent clients, results, metrics, employment or testimonials.",
+      "Don't replace the owner?s chosen thumbnails or hide section/social icons without a request.",
+      "Don't reintroduce the removed line-carries-colour scroll effect that hid content.",
+      "Don't impose arbitrary fixed one-screen heights on the growing project library."
+    ]
+  }
+}
