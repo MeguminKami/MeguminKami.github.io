@@ -14,6 +14,8 @@ import { initTerminalGameShowcases } from "./widgets/terminal-games.js";
 import { initBatalhaNavalRpgWidgets } from "./widgets/batalha-naval-rpg.js";
 import "../assets/motion/motion.js";
 
+import { initProjectReadingLayout } from "./components/project-reading.js";
+
 initTheme();
 
 async function initApp() {
@@ -39,6 +41,7 @@ async function initApp() {
 
     initFilters();
     await initTechnologyLabels();
+    initProjectReadingLayout();
 }
 
 if (document.readyState === "loading") {

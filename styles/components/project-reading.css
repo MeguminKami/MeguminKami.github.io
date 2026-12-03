@@ -1,0 +1,44 @@
+/* Reading order lives in the document; these rules keep repeat groups complete. */
+[data-balanced-grid] {
+    display: grid;
+    grid-template-columns: repeat(var(--balanced-columns, 1), minmax(0, 1fr)) !important;
+    align-items: stretch;
+}
+[data-balanced-grid] > * { min-width: 0; grid-column: auto; }
+[data-balanced-grid] > :is(.featureCard, .toolCard, .processStep, .improvementCard):hover { transform: none; }
+.projectContents { margin: 24px 0 48px; padding-block: 20px; border-block: 1px solid var(--border); }
+.projectContents p { margin: 0 0 12px; font-size: 14px; font-weight: 650; color: var(--text); }
+.projectContents > div { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.projectContents a { font-size: 13px; color: var(--text-muted); text-underline-offset: 4px; }
+.projectContents a:hover { color: var(--text); }
+.projectArticle .contentSection { scroll-margin-top: 100px; }
+.projectArticle .contentSection > p { max-width: 72ch; }
+.sourceInfrastructure, .outputComposer { margin-top: 28px; padding-block: 20px; border-block: 1px solid var(--border); }
+.sourceInfrastructure h3, .outputComposer h3 { margin-top: 0; }
+.terminalSourceCard { border-left: 1px solid var(--border); }
+.symbolIcon { display: inline-block; width: 24px; height: 24px; flex-shrink: 0; object-fit: contain; vertical-align: middle; }
+:is(.interfaceIconLarge, .featureIcon, .architectureIcon, .toolIcon) .symbolIcon { width: 32px; height: 32px; }
+:is(.storyIcon, .calloutIcon, .detailIcon, .tipsIcon, .improvementIcon, .workflowIcon, .resourceIcon) .symbolIcon { width: 24px; height: 24px; }
+.filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 5px; }
+.filters .pill { flex-shrink: 0; }
+@media (max-width: 600px) {
+    .projectContents { margin-block: 24px 32px; }
+    .projectContents > div { gap: 12px 20px; }
+}
+/* PNG symbols retain the same control and theme states as the vector originals. */
+.themeMoon, body.light .themeSun { display: none; }
+body.light .themeMoon { display: block; }
+.searchField > .symbolIcon { position: absolute; width: 18px; height: 18px; top: 14px; left: 14px; pointer-events: none; }
+.cardAction .symbolIcon, .navLink .symbolIcon { width: 18px; height: 18px; }
+.techItem { display: inline-flex; align-items: center; gap: 7px; }
+.interfaceCard:hover { transform: none; box-shadow: none; border-color: var(--border); }
+.interfaceCard:hover::before { opacity: 0; }
+.interfaceCard:hover .interfaceIconLarge { transform: none; box-shadow: none; }
+.interfaceCard .interfaceTag { margin-top: auto; align-self: flex-start; }
+body.light .terminalCodePath { color: #69458f; }
+.terminalMethodCard { border-left: 1px solid var(--border); }
+
+.interfaceCard .interfaceBody { display: flex; flex-direction: column; flex: 1; align-items: flex-start; }
+.interfaceCard .interfaceBody > .interfaceTag { margin-top: auto; }
+.projectTechStack[data-balanced-grid] { gap: 10px; }
+.projectTechStack > .technologyTag { justify-content: flex-start; }

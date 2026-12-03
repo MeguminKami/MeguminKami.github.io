@@ -51,6 +51,9 @@ test('every project has an organized thumbnail and its own case-study page', asy
         assert.equal(project.highlights.length, 2, project.title);
         assert.ok(project.highlights.every(value => typeof value === 'string' && value.trim()), project.title);
         assert.ok(getTechnology(project.primaryTechnology), project.title);
+        for (const label of project.tags) {
+            for (const file of getTechnology(label).files) await access(resolve(root, 'assets/icons', file));
+        }
         await access(resolve(root, '.' + project.cover.image));
         assert.ok(project.viewHref.startsWith('/projects/'), project.title);
         await access(resolve(root, '.' + project.viewHref, 'index.html'));
@@ -61,9 +64,28 @@ test('technology marks resolve to local assets and concepts do not invent brand 
     assert.equal(getTechnology(' Python ').color, '#3776ab');
     assert.equal(getTechnology('C/C++').files.length, 2);
     assert.equal(getTechnology('HTML/CSS').files.length, 2);
-    assert.equal(getTechnology('Scheduling Algorithms'), null);
+    assert.equal(getTechnology('Scheduling Algorithms').concept, true);
+    assert.equal(getTechnology('PLC').files[0], 'ui-cpu.png');
     for (const technology of Object.values(technologies)) {
         assert.match(technology.color, /^#[\da-f]{6}$/i);
-        for (const file of technology.files) await access(resolve(root, 'assets/icons', file));
+        for (const file of technology.files) {
+            assert.ok(file.endsWith('.png'));
+            await access(resolve(root, 'assets/icons', file));
+        }
+    }
+});
+
+
+import { balancedColumns } from '../scripts/components/project-reading.js';
+test('editorial groups always form complete responsive rows', () => {
+    assert.equal(balancedColumns(6, 4), 3);
+    assert.equal(balancedColumns(4, 3), 2);
+    assert.equal(balancedColumns(3, 2), 1);
+    for (let count = 1; count <= 12; count++) {
+        for (let available = 1; available <= 4; available++) {
+            const columns = balancedColumns(count, available);
+            assert.equal(count % columns, 0);
+            assert.ok(columns <= available);
+        }
     }
 });

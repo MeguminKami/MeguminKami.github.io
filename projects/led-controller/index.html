@@ -8,7 +8,7 @@
         content="ESP32 LED Controller - Wi-Fi LED strip controller with on-device FastLED rendering, device-hosted web UI, special modes, and responsive browser controls."
     >
     <title>ESP32 LED Controller - Project</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/site/mark.svg">
+    <link rel="icon" type="image/png" href="/assets/site/mark.png">
     <link rel="stylesheet" href="/styles/main.css">
     <meta name="theme-color" content="#f6f3ef">
 </head>
@@ -20,7 +20,7 @@
     <div id="siteHeader" class="siteHeader"></div>
 
     <a href="/index.html#projects" class="backLink">
-        &larr; Back to Projects
+        <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
     </a>
 
     <main id="main" class="projectArticle projectArticle--wide projectArticle--metrics-spaced ledProject">
@@ -45,7 +45,7 @@
                         </p>
                     </div>
 
-                    <div class="quickFacts">
+                    <div class="quickFacts" data-balanced-grid data-grid-max="4" data-grid-min="140">
                         <div class="factItem">
                             <span class="factLabel">Latest Update</span>
                             <span class="factValue" data-project-latest-update>28 March 2026</span>
@@ -69,7 +69,8 @@
 
         <div class="projectContent">
             <div class="projectMain">
-                <section id="overview" class="contentSection sectionCard">
+                <nav class="projectContents" aria-label="On this page"><p>On this page</p><div><a href="#overview">Overview</a><a href="#project-story">Project Story</a><a href="#interface-mockups">Web Interface</a><a href="#key-features">Key Features</a><a href="#standard-modes">Standard Modes Showcase</a><a href="#special-modes">Special Modes Showcase</a><a href="#how-it-works">How It Works</a><a href="#technical-stack">Technical Stack</a><a href="#technical-architecture">Technical Architecture</a><a href="#installation-setup-overview">Installation / Setup Overview</a><a href="#api-control-workflow">API / Control Workflow</a><a href="#project-links">Project Links</a></div></nav>
+<section id="overview" class="contentSection sectionCard">
                     <h2>Overview</h2>
                     <p class="muted">
                         This project combines embedded firmware and a browser-based dashboard into one self-hosted LED
@@ -80,7 +81,7 @@
                         underneath.
                     </p>
 
-                    <div class="metricsGrid">
+                    <div class="metricsGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="metricCard">
                             <div class="metricValue grad">100 Hz</div>
                             <div class="metricLabel">Runtime Loop</div>
@@ -104,22 +105,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
-                    <h2>Technical Stack</h2>
-                    <div class="techList">
-                        <span class="techItem">ESP32</span>
-                        <span class="techItem">Arduino</span>
-                        <span class="techItem">FastLED</span>
-                        <span class="techItem">ESPAsyncWebServer</span>
-                        <span class="techItem">WiFi + mDNS</span>
-                        <span class="techItem">LittleFS</span>
-                        <span class="techItem">HTML</span>
-                        <span class="techItem">CSS</span>
-                        <span class="techItem">JavaScript</span>
-                    </div>
-                </section>
-
-                <section class="contentSection sectionCard storySection">
+<section id="project-story" class="contentSection sectionCard storySection">
                     <div class="storyIntro">
                         <h2>Project Story</h2>
                         <p class="muted">
@@ -128,10 +114,10 @@
                         </p>
                     </div>
 
-                    <div class="storyFlow">
+                    <div class="storyFlow" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="storyCard storyProblem">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x26A0;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-triangle-alert.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Challenge</span>
                             </div>
                             <p class="muted">
@@ -147,7 +133,7 @@
 
                         <div class="storyCard storyIdea">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x1F4A1;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-lightbulb.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Design Goal</span>
                             </div>
                             <p class="muted">
@@ -162,7 +148,7 @@
 
                         <div class="storyCard storySolution">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x2705;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-circle-check.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Result</span>
                             </div>
                             <p class="muted">
@@ -178,115 +164,38 @@
                     </div>
                 </section>
 
-                <section id="how-it-works" class="contentSection sectionCard">
-                    <h2>How It Works</h2>
+<section id="interface-mockups" class="contentSection sectionCard">
+                    <h2>Web Interface</h2>
                     <p class="muted">
-                        The interaction model is intentionally simple: the browser handles visibility and control, while
-                        the ESP32 handles state, timing, and pixel output.
-                    </p>
-                    <p class="muted">
-                        This is a DIY project for self use and not for mass production.
+                        The UI is designed to make an embedded controller feel product-grade: dark ambient surfaces,
+                        live status, bright contrast, and visual cues that suggest the strip is actively responding in
+                        real time.
                     </p>
 
-                    <div class="workflowTimeline">
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x1F4F6;</div>
-                            <div class="workflowContent">
-                                <h4>Join the device on the local network</h4>
-                                <p class="muted smallText">
-                                    The controller becomes reachable through <code>http://led.local</code> or its local
-                                    IP address using Wi-Fi plus <code>mDNS</code>.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">01</div>
+                    <div class="ledWebsiteEmbed ledWebsiteEmbed--main">
+                        <div class="embedHeader">
+                            <a href="/demos/led-controller/index.html" class="embedBadge" target="_blank" rel="noopener">Open Web Interface</a>
                         </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x1F4C2;</div>
-                            <div class="workflowContent">
-                                <h4>Load the frontend from the ESP32</h4>
-                                <p class="muted smallText">
-                                    HTML, CSS, and JavaScript are served directly from <code>LittleFS</code>, so the
-                                    device ships its own control panel.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">02</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x1F50D;</div>
-                            <div class="workflowContent">
-                                <h4>Read live status and current state</h4>
-                                <p class="muted smallText">
-                                    The interface checks routes such as <code>/status</code> and <code>/state</code> to
-                                    populate controls, connection indicators, and the current lighting setup.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">03</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x2699;</div>
-                            <div class="workflowContent">
-                                <h4>Apply mode and parameter changes</h4>
-                                <p class="muted smallText">
-                                    Updates from sliders, color controls, mode pickers, and category tools are sent back
-                                    through the control API without moving rendering responsibility to the browser.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">04</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x2728;</div>
-                            <div class="workflowContent">
-                                <h4>Render frames on-device</h4>
-                                <p class="muted smallText">
-                                    The firmware computes the LED frame, writes pixels with <code>FastLED</code>, and
-                                    keeps animation playback smooth at roughly 100 Hz.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">05</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">&#x23F1;</div>
-                            <div class="workflowContent">
-                                <h4>Rotate themed sequences automatically</h4>
-                                <p class="muted smallText">
-                                    Special categories can cycle through enabled submodes every 10 minutes in the order
-                                    defined from the UI.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">06</div>
-                        </div>
+                        <iframe
+                            src="/demos/led-controller/index.html"
+                            class="websiteFrame"
+                            title="LED Controller Main Interface"
+                            loading="lazy"
+                        ></iframe>
                     </div>
 
-                    <div class="calloutBox calloutInfo">
-                        <div class="calloutIcon">&#x2139;</div>
-                        <div>
-                            <h4>Browser as control layer</h4>
-                            <p class="smallText">
-                                The browser never becomes the animation engine. Its job is to read state, send user
-                                intent, and preview settings. The ESP32 keeps the real runtime alive, which is why the
-                                strip continues animating cleanly even after the control page closes.
-                            </p>
-                        </div>
-                    </div>
                 </section>
 
-
-
-                <section class="contentSection sectionCard">
+<section id="key-features" class="contentSection sectionCard">
                     <h2>Key Features</h2>
                     <p class="muted">
                         The project balances maker flexibility with a product-style control experience so the system feels
                         good to operate, not just technically impressive.
                     </p>
 
-                    <div class="interfaceComponents">
+                    <div class="interfaceComponents" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F680;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-rocket.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Standalone Animation Engine</h3>
                                 <p class="muted smallText">
@@ -298,7 +207,7 @@
                         </div>
 
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4F6;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-radio.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Real-Time Wi-Fi Control</h3>
                                 <p class="muted smallText">
@@ -310,7 +219,7 @@
                         </div>
 
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F39B;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Deep Per-Mode Tuning</h3>
                                 <p class="muted smallText">
@@ -322,7 +231,7 @@
                         </div>
 
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4BE;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-save.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Preset Save / Load / Delete</h3>
                                 <p class="muted smallText">
@@ -334,7 +243,7 @@
                         </div>
 
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4DA;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Special Mode Sequencing</h3>
                                 <p class="muted smallText">
@@ -346,7 +255,7 @@
                         </div>
 
                         <div class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4F1;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-smartphone.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Responsive Product UI</h3>
                                 <p class="muted smallText">
@@ -359,7 +268,7 @@
                     </div>
                 </section>
 
-                <section id="standard-modes" class="contentSection sectionCard">
+<section id="standard-modes" class="contentSection sectionCard">
                     <h2>Standard Modes Showcase</h2>
                     <p class="muted">
                         The standard lighting page covers the everyday interaction model: pick a mode, tune its
@@ -458,7 +367,7 @@
                     </div>
                 </section>
 
-                <section id="special-modes" class="contentSection sectionCard">
+<section id="special-modes" class="contentSection sectionCard">
                     <h2>Special Modes Showcase</h2>
                     <p class="muted">
                         Special modes turn the controller into more than a list of single effects. Each category acts as
@@ -466,7 +375,7 @@
                         keeps playback autonomous.
                     </p>
 
-                    <div class="specialModesGrid specialModesGrid--threeColumn">
+                    <div class="specialModesGrid specialModesGrid--threeColumn" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <article class="specialModeCard">
                             <div class="specialModeHead">
                                 <h3>Christmas</h3>
@@ -514,7 +423,7 @@
                     </div>
 
                     <div class="calloutBox calloutTakeaway">
-                        <div class="calloutIcon">&#x2728;</div>
+                        <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-lightbulb.png" width="24" height="24" alt="" aria-hidden="true"></div>
                         <div>
                             <h4>Theme logic stays inside the firmware</h4>
                             <p class="smallText">
@@ -526,7 +435,119 @@
                     </div>
                 </section>
 
-                <section id="technical-architecture" class="contentSection sectionCard">
+<section id="how-it-works" class="contentSection sectionCard">
+                    <h2>How It Works</h2>
+                    <p class="muted">
+                        The interaction model is intentionally simple: the browser handles visibility and control, while
+                        the ESP32 handles state, timing, and pixel output.
+                    </p>
+                    <p class="muted">
+                        This is a DIY project for self use and not for mass production.
+                    </p>
+
+                    <div class="workflowTimeline">
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-radio.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Join the device on the local network</h4>
+                                <p class="muted smallText">
+                                    The controller becomes reachable through <code>http://led.local</code> or its local
+                                    IP address using Wi-Fi plus <code>mDNS</code>.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">01</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Load the frontend from the ESP32</h4>
+                                <p class="muted smallText">
+                                    HTML, CSS, and JavaScript are served directly from <code>LittleFS</code>, so the
+                                    device ships its own control panel.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">02</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-search.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Read live status and current state</h4>
+                                <p class="muted smallText">
+                                    The interface checks routes such as <code>/status</code> and <code>/state</code> to
+                                    populate controls, connection indicators, and the current lighting setup.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">03</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Apply mode and parameter changes</h4>
+                                <p class="muted smallText">
+                                    Updates from sliders, color controls, mode pickers, and category tools are sent back
+                                    through the control API without moving rendering responsibility to the browser.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">04</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-lightbulb.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Render frames on-device</h4>
+                                <p class="muted smallText">
+                                    The firmware computes the LED frame, writes pixels with <code>FastLED</code>, and
+                                    keeps animation playback smooth at roughly 100 Hz.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">05</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-clock.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Rotate themed sequences automatically</h4>
+                                <p class="muted smallText">
+                                    Special categories can cycle through enabled submodes every 10 minutes in the order
+                                    defined from the UI.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">06</div>
+                        </div>
+                    </div>
+
+                    <div class="calloutBox calloutInfo">
+                        <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-info.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                        <div>
+                            <h4>Browser as control layer</h4>
+                            <p class="smallText">
+                                The browser never becomes the animation engine. Its job is to read state, send user
+                                intent, and preview settings. The ESP32 keeps the real runtime alive, which is why the
+                                strip continues animating cleanly even after the control page closes.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+<section id="technical-stack" class="contentSection sectionCard">
+                    <h2>Technical Stack</h2>
+                    <div class="techList">
+                        <span class="techItem">ESP32</span>
+                        <span class="techItem">Arduino</span>
+                        <span class="techItem">FastLED</span>
+                        <span class="techItem">ESPAsyncWebServer</span>
+                        <span class="techItem">WiFi + mDNS</span>
+                        <span class="techItem">LittleFS</span>
+                        <span class="techItem">HTML</span>
+                        <span class="techItem">CSS</span>
+                        <span class="techItem">JavaScript</span>
+                    </div>
+                </section>
+
+<section id="technical-architecture" class="contentSection sectionCard">
                     <h2>Technical Architecture</h2>
                     <p class="muted">
                         The architecture is intentionally split so the browser can feel modern and convenient while the
@@ -539,26 +560,26 @@
                             <span class="ledArchitectureLabel">Browser UI</span>
                             <strong>Control Layer</strong>
                         </div>
-                        <div class="ledArchitectureArrow" aria-hidden="true">&rarr;</div>
+                        <div class="ledArchitectureArrow" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-arrow-up-right.png" width="24" height="24" alt="" aria-hidden="true"></div>
                         <div class="ledArchitectureNode">
                             <span class="ledArchitectureLabel">ESP32 HTTP Layer</span>
                             <strong>LittleFS + Async Server</strong>
                         </div>
-                        <div class="ledArchitectureArrow" aria-hidden="true">&rarr;</div>
+                        <div class="ledArchitectureArrow" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-arrow-up-right.png" width="24" height="24" alt="" aria-hidden="true"></div>
                         <div class="ledArchitectureNode">
                             <span class="ledArchitectureLabel">Firmware Runtime</span>
                             <strong>State + Animation Engine</strong>
                         </div>
-                        <div class="ledArchitectureArrow" aria-hidden="true">&rarr;</div>
+                        <div class="ledArchitectureArrow" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-arrow-up-right.png" width="24" height="24" alt="" aria-hidden="true"></div>
                         <div class="ledArchitectureNode">
                             <span class="ledArchitectureLabel">LED Output</span>
                             <strong>FastLED.show()</strong>
                         </div>
                     </div>
 
-                    <div class="architectureGrid architectureGrid--threeColumn">
+                    <div class="architectureGrid architectureGrid--threeColumn" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x1F310;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-network.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>Browser Interface</h3>
                             <p class="smallText muted">
                                 Responsive HTML, CSS, and JavaScript UI for live controls, strip preview, power state,
@@ -567,7 +588,7 @@
                         </div>
 
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x1F4C1;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>LittleFS Hosting</h3>
                             <p class="smallText muted">
                                 Frontend files live on the device itself, removing the need for a separate web server or
@@ -576,7 +597,7 @@
                         </div>
 
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x1F4E1;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-radio.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>Network Discovery</h3>
                             <p class="smallText muted">
                                 Wi-Fi connectivity plus <code>mDNS</code> makes the controller discoverable through
@@ -585,7 +606,7 @@
                         </div>
 
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x2699;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>Control Endpoints</h3>
                             <p class="smallText muted">
                                 Small HTTP routes expose state reads, state updates, and immediate power control without
@@ -594,7 +615,7 @@
                         </div>
 
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x1F9E0;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-cpu.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>Animation Runtime</h3>
                             <p class="smallText muted">
                                 The loop tracks mode settings, computes each frame on-device, and preserves playback
@@ -603,7 +624,7 @@
                         </div>
 
                         <div class="architectureCard">
-                            <div class="architectureIcon">&#x1F4A1;</div>
+                            <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-lightbulb.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <h3>Hardware Output</h3>
                             <p class="smallText muted">
                                 Default output targets a WS2813 strip on GPIO 4 with 88 LEDs and GRB color order, while
@@ -613,14 +634,14 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="installation-setup-overview" class="contentSection sectionCard">
                     <h2>Installation / Setup Overview</h2>
                     <p class="muted">
                         The setup flow stays maker-friendly: flash the firmware, upload the web assets, connect the strip,
                         and the controller becomes a self-contained lighting endpoint on the local network.
                     </p>
                     <br>
-                    <div class="processSteps">
+                    <div class="processSteps" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="processStep">
                             <div class="stepNumber">1</div>
                             <h4>Flash the ESP32 firmware</h4>
@@ -665,7 +686,7 @@
                     </div>
 
                     <div class="calloutBox calloutInfo">
-                        <div class="calloutIcon">&#x1F527;</div>
+                        <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                         <div>
                             <h4>Default hardware profile</h4>
                             <p class="smallText">
@@ -676,7 +697,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="api-control-workflow" class="contentSection sectionCard">
                     <h2>API / Control Workflow</h2>
                     <p class="muted">
                         The API surface stays intentionally narrow so the browser has exactly what it needs to be useful
@@ -692,10 +713,10 @@
                         <li>The firmware continues frame generation locally and pushes updates with <code>FastLED.show()</code>.</li>
                     </ol>
 
-                    <div class="detailGrid">
+                    <div class="detailGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="detailCard">
                             <div class="detailHeader">
-                                <div class="detailIcon">&#x1F50E;</div>
+                                <div class="detailIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Status</h3>
                             </div>
                             <p class="smallText muted">
@@ -705,7 +726,7 @@
 
                         <div class="detailCard">
                             <div class="detailHeader">
-                                <div class="detailIcon">&#x1F4DD;</div>
+                                <div class="detailIcon"><img class="symbolIcon" src="/assets/icons/ui-file-code-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>State</h3>
                             </div>
                             <p class="smallText muted">
@@ -715,7 +736,7 @@
 
                         <div class="detailCard">
                             <div class="detailHeader">
-                                <div class="detailIcon">&#x2699;</div>
+                                <div class="detailIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Apply</h3>
                             </div>
                             <p class="smallText muted">
@@ -726,7 +747,7 @@
 
                         <div class="detailCard">
                             <div class="detailHeader">
-                                <div class="detailIcon">&#x23FB;</div>
+                                <div class="detailIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Off</h3>
                             </div>
                             <p class="smallText muted">
@@ -739,7 +760,7 @@
                         <div class="codeHeader">
                             <span class="codeTitle">controller-routes.txt</span>
                             <button type="button" class="copyBtn">
-                                <span class="copyIcon">&#x2398;</span>
+                                <span class="copyIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="copyText">Copy</span>
                             </button>
                         </div>
@@ -750,30 +771,7 @@
                     </div>
                 </section>
 
-                <section id="interface-mockups" class="contentSection sectionCard">
-                    <h2>Web Interface</h2>
-                    <p class="muted">
-                        The UI is designed to make an embedded controller feel product-grade: dark ambient surfaces,
-                        live status, bright contrast, and visual cues that suggest the strip is actively responding in
-                        real time.
-                    </p>
-                    
-                    <div class="ledWebsiteEmbed ledWebsiteEmbed--main">
-                        <div class="embedHeader">
-                            <a href="/demos/led-controller/index.html" class="embedBadge" target="_blank" rel="noopener">Open Web Interface</a>
-                        </div>
-                        <iframe
-                            src="/demos/led-controller/index.html"
-                            class="websiteFrame"
-                            title="LED Controller Main Interface"
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-    
-                </section>
-
-
-                <section class="contentSection sectionCard ctaSection">
+<section id="project-links" class="contentSection sectionCard ctaSection">
                     <h2>Project Links</h2>
                     <p class="muted smallText">Download builds, browse the source, or head back to all projects.</p>
                     <div class="projectLinks">
@@ -781,7 +779,7 @@
                             View Source Code
                         </a>
                         <a href="/index.html#projects" class="btn secondary">
-                            &larr; Back to Projects
+                            <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
                         </a>
                     </div>
                 </section>
@@ -794,7 +792,7 @@
 </div>
 
 <div id="lightbox" class="lightbox" aria-hidden="true">
-    <button class="lightboxClose" aria-label="Close lightbox">&#x2715;</button>
+    <button class="lightboxClose" aria-label="Close lightbox"><img class="symbolIcon" src="/assets/icons/ui-x.png" width="24" height="24" alt="" aria-hidden="true"></button>
     <img id="lightboxImg" src="" alt="" class="lightboxImage">
     <div class="lightboxCaption" id="lightboxCaption"></div>
 </div>

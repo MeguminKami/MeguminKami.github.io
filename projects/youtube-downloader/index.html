@@ -8,7 +8,7 @@
         content="YTGrab - Modern desktop app for downloading YouTube videos or audio with queue-based downloads, playlist selection, live progress, and saved history."
     >
     <title>YTGrab - Project</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/site/mark.svg">
+    <link rel="icon" type="image/png" href="/assets/site/mark.png">
     <link rel="stylesheet" href="/styles/main.css">
     <meta name="theme-color" content="#f6f3ef">
 </head>
@@ -20,7 +20,7 @@
     <div id="siteHeader" class="siteHeader"></div>
 
     <a href="/index.html#projects" class="backLink">
-        &larr; Back to Projects
+        <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
     </a>
 
     <main id="main" class="projectArticle projectArticle--wide projectArticle--metrics-spaced ytdlProject">
@@ -45,7 +45,7 @@
                         </p>
                     </div>
 
-                    <div class="quickFacts">
+                    <div class="quickFacts" data-balanced-grid data-grid-max="4" data-grid-min="140">
                         <div class="factItem">
                             <span class="factLabel">Latest Update</span>
                             <span class="factValue" data-project-latest-update>2026-03-22</span>
@@ -70,7 +70,8 @@
         <div class="projectContent">
             <div class="projectMain">
 
-                <section class="contentSection sectionCard">
+                <nav class="projectContents" aria-label="On this page"><p>On this page</p><div><a href="#overview">Overview</a><a href="#project-story">Project Story</a><a href="#interface-walkthrough">Interface Walkthrough</a><a href="#key-features">Key Features</a><a href="#user-workflow">User Workflow</a><a href="#dark-and-light-modes">Dark and Light Modes</a><a href="#technical-stack">Technical Stack</a><a href="#application-limitations">Application Limitations</a><a href="#project-links">Project Links</a></div></nav>
+<section id="overview" class="contentSection sectionCard">
                     <h2>Overview</h2>
                     <p class="muted">
                         This version of YTGrab is no longer a simple paste-and-save downloader. It gives users real
@@ -79,7 +80,7 @@
                         <code>cookies.txt</code> support for tougher YouTube verification cases.
                     </p>
 
-                    <div class="metricsGrid">
+                    <div class="metricsGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="metricCard">
                             <div class="metricValue grad2">2</div>
                             <div class="metricLabel">Download Modes</div>
@@ -106,19 +107,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
-                    <h2>Technical Stack</h2>
-                    <div class="techList">
-                        <span class="techItem">Python</span>
-                        <span class="techItem">CustomTkinter</span>
-                        <span class="techItem">yt-dlp</span>
-                        <span class="techItem">Pillow</span>
-                        <span class="techItem">FFmpeg</span>
-                        <span class="techItem">Local Persistence</span>
-                    </div>
-                </section>
-
-                <section class="contentSection sectionCard">
+<section id="project-story" class="contentSection sectionCard">
                     <h2>Project Story</h2>
                     <p class="muted">
                         YTGrab evolved from a simple download script into a deliberate desktop workflow moving from
@@ -179,193 +168,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
-                    <h2>Key Features</h2>
-                    <p class="muted">
-                        YTGrab combines powerful download capabilities with thoughtful UX design giving you full control
-                        over format selection, batch management, and progress monitoring in a polished desktop experience.
-                    </p>
-
-                    <div class="interfaceComponents">
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">🎬</div>
-                            <div class="interfaceBody">
-                                <h3>Format Selection</h3>
-                                <p class="muted smallText">
-                                    Download as MP4 video (360p to 2160p) or export MP3 audio (128-320 kbps). Quality options
-                                    come directly from <code>yt-dlp</code> metadata, so you get real format availability, not
-                                    hard-coded promises. Higher resolutions may require FFmpeg merging.
-                                </p>
-                                <div class="interfaceTag">Video & Audio</div>
-                            </div>
-                        </div>
-
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">📦</div>
-                            <div class="interfaceBody">
-                                <h3>Batch Queue System</h3>
-                                <p class="muted smallText">
-                                    Add multiple items to the queue before starting downloads. Each entry stores its URL,
-                                    thumbnail, title, format, and quality settings. Reorder, remove, or manage items freely,
-                                    then process everything in one organized batch.
-                                </p>
-                                <div class="interfaceTag">Batch Processing</div>
-                            </div>
-                        </div>
-
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">📚</div>
-                            <div class="interfaceBody">
-                                <h3>Playlist Control</h3>
-                                <p class="muted smallText">
-                                    Choose specific videos from playlists instead of downloading everything. Select individual
-                                    entries, add them separately to the queue, or merge selected items into one output when that
-                                    workflow fits better.
-                                </p>
-                                <div class="interfaceTag">Advanced Selection</div>
-                            </div>
-                        </div>
-
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">📊</div>
-                            <div class="interfaceBody">
-                                <h3>Progress Tracking</h3>
-                                <p class="muted smallText">
-                                    Monitor downloads in real-time with live updates on current item, queue position, batch
-                                    progress, download speed, and size estimates. Clear visibility into what's running and how
-                                    much time remains.
-                                </p>
-                                <div class="interfaceTag">Real-time Status</div>
-                            </div>
-                        </div>
-
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">🗂️</div>
-                            <div class="interfaceBody">
-                                <h3>Download History</h3>
-                                <p class="muted smallText">
-                                        Every completed and failed download persists in history with full context success states,
-                                        error messages, cookie readiness indicators, and source URLs. Easy troubleshooting and
-                                    re-attempts when things go wrong.
-                                </p>
-                                <div class="interfaceTag">Session Memory</div>
-                            </div>
-                        </div>
-
-                        <div class="interfaceCard">
-                            <div class="interfaceIconLarge">🌓</div>
-                            <div class="interfaceBody">
-                                <h3>Theme Modes</h3>
-                                <p class="muted smallText">
-                                    Switch between dark and light themes with localStorage persistence. Your preference stays
-                                    consistent across sessions, and the entire interface adapts smoothly with no jarring
-                                    transitions or inconsistent styling.
-                                </p>
-                                <div class="interfaceTag">Visual Customization</div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="contentSection sectionCard">
-                    <h2>User Workflow</h2>
-                    <p class="muted">
-                        YTGrab is built around a repeatable batch workflow that puts control in your hands preview first,
-                        configure options, queue multiple items, then download everything together.
-                    </p>
-
-                    <div class="workflowTimeline">
-                        <div class="workflowStep">
-                            <div class="workflowIcon">📋</div>
-                            <div class="workflowContent">
-                                <h4>Paste URL</h4>
-                                <p class="muted smallText">
-                                    Drop in any YouTube watch link, Shorts URL, or full playlist URL to get started.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">01</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">🔍</div>
-                            <div class="workflowContent">
-                                <h4>Preview Media</h4>
-                                <p class="muted smallText">
-                                    View title, channel, thumbnail, and duration before making any format decisions.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">02</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">⚙️</div>
-                            <div class="workflowContent">
-                                <h4>Select Format</h4>
-                                <p class="muted smallText">
-                                    Choose between Video (MP4) or Audio (MP3) mode, then pick your preferred quality or bitrate.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">03</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">📚</div>
-                            <div class="workflowContent">
-                                <h4>Handle Playlists</h4>
-                                <p class="muted smallText">
-                                    For playlists, select specific videos you want and decide whether to merge them or keep separate.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">04</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">➕</div>
-                            <div class="workflowContent">
-                                <h4>Add to Queue</h4>
-                                <p class="muted smallText">
-                                    Queue up the configured item add as many as you need before starting any downloads.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">05</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">🚀</div>
-                            <div class="workflowContent">
-                                <h4>Start Batch</h4>
-                                <p class="muted smallText">
-                                    Choose your output folder, then launch all queued downloads together in one organized batch.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">06</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">📊</div>
-                            <div class="workflowContent">
-                                <h4>Track Progress</h4>
-                                <p class="muted smallText">
-                                    Monitor live progress with speed, size, and status for each item as downloads run.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">07</div>
-                        </div>
-
-                        <div class="workflowStep">
-                            <div class="workflowIcon">✅</div>
-                            <div class="workflowContent">
-                                <h4>Review History</h4>
-                                <p class="muted smallText">
-                                    Check completed downloads or revisit failed jobs with full context and error details.
-                                </p>
-                            </div>
-                            <div class="workflowNumber">08</div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="contentSection sectionCard">
+<section id="interface-walkthrough" class="contentSection sectionCard">
                     <h2>Interface Walkthrough</h2>
                     <p class="muted">
                         A visual tour of YTGrab's desktop interface from media preview and option selection to queue
@@ -395,7 +198,193 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="key-features" class="contentSection sectionCard">
+                    <h2>Key Features</h2>
+                    <p class="muted">
+                        YTGrab combines powerful download capabilities with thoughtful UX design giving you full control
+                        over format selection, batch management, and progress monitoring in a polished desktop experience.
+                    </p>
+
+                    <div class="interfaceComponents" data-balanced-grid data-grid-max="3" data-grid-min="240">
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Format Selection</h3>
+                                <p class="muted smallText">
+                                    Download as MP4 video (360p to 2160p) or export MP3 audio (128-320 kbps). Quality options
+                                    come directly from <code>yt-dlp</code> metadata, so you get real format availability, not
+                                    hard-coded promises. Higher resolutions may require FFmpeg merging.
+                                </p>
+                                <div class="interfaceTag">Video & Audio</div>
+                            </div>
+                        </div>
+
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Batch Queue System</h3>
+                                <p class="muted smallText">
+                                    Add multiple items to the queue before starting downloads. Each entry stores its URL,
+                                    thumbnail, title, format, and quality settings. Reorder, remove, or manage items freely,
+                                    then process everything in one organized batch.
+                                </p>
+                                <div class="interfaceTag">Batch Processing</div>
+                            </div>
+                        </div>
+
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Playlist Control</h3>
+                                <p class="muted smallText">
+                                    Choose specific videos from playlists instead of downloading everything. Select individual
+                                    entries, add them separately to the queue, or merge selected items into one output when that
+                                    workflow fits better.
+                                </p>
+                                <div class="interfaceTag">Advanced Selection</div>
+                            </div>
+                        </div>
+
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-chart-no-axes-combined.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Progress Tracking</h3>
+                                <p class="muted smallText">
+                                    Monitor downloads in real-time with live updates on current item, queue position, batch
+                                    progress, download speed, and size estimates. Clear visibility into what's running and how
+                                    much time remains.
+                                </p>
+                                <div class="interfaceTag">Real-time Status</div>
+                            </div>
+                        </div>
+
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Download History</h3>
+                                <p class="muted smallText">
+                                        Every completed and failed download persists in history with full context success states,
+                                        error messages, cookie readiness indicators, and source URLs. Easy troubleshooting and
+                                    re-attempts when things go wrong.
+                                </p>
+                                <div class="interfaceTag">Session Memory</div>
+                            </div>
+                        </div>
+
+                        <div class="interfaceCard">
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="interfaceBody">
+                                <h3>Theme Modes</h3>
+                                <p class="muted smallText">
+                                    Switch between dark and light themes with localStorage persistence. Your preference stays
+                                    consistent across sessions, and the entire interface adapts smoothly with no jarring
+                                    transitions or inconsistent styling.
+                                </p>
+                                <div class="interfaceTag">Visual Customization</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+<section id="user-workflow" class="contentSection sectionCard">
+                    <h2>User Workflow</h2>
+                    <p class="muted">
+                        YTGrab is built around a repeatable batch workflow that puts control in your hands preview first,
+                        configure options, queue multiple items, then download everything together.
+                    </p>
+
+                    <div class="workflowTimeline">
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-file-code-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Paste URL</h4>
+                                <p class="muted smallText">
+                                    Drop in any YouTube watch link, Shorts URL, or full playlist URL to get started.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">01</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-search.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Preview Media</h4>
+                                <p class="muted smallText">
+                                    View title, channel, thumbnail, and duration before making any format decisions.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">02</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Select Format</h4>
+                                <p class="muted smallText">
+                                    Choose between Video (MP4) or Audio (MP3) mode, then pick your preferred quality or bitrate.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">03</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-layers.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Handle Playlists</h4>
+                                <p class="muted smallText">
+                                    For playlists, select specific videos you want and decide whether to merge them or keep separate.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">04</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Add to Queue</h4>
+                                <p class="muted smallText">
+                                    Queue up the configured item add as many as you need before starting any downloads.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">05</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-rocket.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Start Batch</h4>
+                                <p class="muted smallText">
+                                    Choose your output folder, then launch all queued downloads together in one organized batch.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">06</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-chart-no-axes-combined.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Track Progress</h4>
+                                <p class="muted smallText">
+                                    Monitor live progress with speed, size, and status for each item as downloads run.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">07</div>
+                        </div>
+
+                        <div class="workflowStep">
+                            <div class="workflowIcon"><img class="symbolIcon" src="/assets/icons/ui-circle-check.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div class="workflowContent">
+                                <h4>Review History</h4>
+                                <p class="muted smallText">
+                                    Check completed downloads or revisit failed jobs with full context and error details.
+                                </p>
+                            </div>
+                            <div class="workflowNumber">08</div>
+                        </div>
+                    </div>
+                </section>
+
+<section id="dark-and-light-modes" class="contentSection sectionCard">
                     <h2>Dark and Light Modes</h2>
                     <p class="muted">
                         YTGrab supports both dark and light themes with localStorage persistence. Use the interactive
@@ -422,7 +411,19 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="technical-stack" class="contentSection sectionCard">
+                    <h2>Technical Stack</h2>
+                    <div class="techList">
+                        <span class="techItem">Python</span>
+                        <span class="techItem">CustomTkinter</span>
+                        <span class="techItem">yt-dlp</span>
+                        <span class="techItem">Pillow</span>
+                        <span class="techItem">FFmpeg</span>
+                        <span class="techItem">Local Persistence</span>
+                    </div>
+                </section>
+
+<section id="application-limitations" class="contentSection sectionCard">
                     <h2>Application Limitations</h2>
                     <p class="muted">
                         YTGrab's core functionality depends entirely on a valid <code>cookies.txt</code> file exported from
@@ -475,8 +476,7 @@
                     </p>
                 </section>
 
-
-                <section class="contentSection sectionCard ctaSection">
+<section id="project-links" class="contentSection sectionCard ctaSection">
                     <h2>Project Links</h2>
                     <p class="muted smallText">Download builds, browse the source, or head back to all projects.</p>
                     <div class="projectLinks">
@@ -487,7 +487,7 @@
                             View Releases
                         </a>
                         <a href="/index.html#projects" class="btn secondary">
-                            &larr; Back to Projects
+                            <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
                         </a>
                     </div>
                 </section>
@@ -501,7 +501,7 @@
 
 <!-- Lightbox Modal -->
 <div id="lightbox" class="lightbox" aria-hidden="true">
-    <button class="lightboxClose" aria-label="Close lightbox">&#x2715;</button>
+    <button class="lightboxClose" aria-label="Close lightbox"><img class="symbolIcon" src="/assets/icons/ui-x.png" width="24" height="24" alt="" aria-hidden="true"></button>
     <img id="lightboxImg" src="" alt="" class="lightboxImage">
     <div class="lightboxCaption" id="lightboxCaption"></div>
 </div>

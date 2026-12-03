@@ -105,7 +105,7 @@ function renderProjectCards(grid, projects) {
             action.className = 'cardAction';
             action.href = project.viewHref;
             action.setAttribute('aria-label', `View ${project.title}`);
-            action.innerHTML = 'View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>';
+            action.innerHTML = 'View project <img class="symbolIcon" src="/assets/icons/symbol-0399af155c6b.png" width="24" height="24" alt="" aria-hidden="true">';
             footer.append(action);
         }
         body.append(meta, titleRow, description);

@@ -13,6 +13,7 @@ export function initFilters() {
     const filters = document.getElementById('technologyFilters');
     if (!grid || !filters || filters.dataset.bound) return;
     filters.dataset.bound = 'true';
+    appendTechnologyIcon(filters.querySelector('[data-filter="all"]'), 'All projects');
     const search = document.getElementById('projectSearch');
     const status = document.getElementById('projectStatus');
     const empty = document.getElementById('projectEmpty');

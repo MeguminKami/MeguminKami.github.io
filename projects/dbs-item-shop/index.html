@@ -8,7 +8,7 @@
         content="DBS Item Shop - PHP course project for SIE UC focused on the Djabusabi online store, user flows, catalog management, checkout, and administration."
     >
     <title>DBS Item Shop - Project</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/site/mark.svg">
+    <link rel="icon" type="image/png" href="/assets/site/mark.png">
     <link rel="stylesheet" href="/styles/main.css">
     <meta name="theme-color" content="#f6f3ef">
 </head>
@@ -20,7 +20,7 @@
     <div id="siteHeader" class="siteHeader"></div>
 
     <a href="/index.html#projects" class="backLink">
-        &larr; Back to Projects
+        <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
     </a>
 
     <main id="main" class="projectArticle projectArticle--wide dbsProject">
@@ -47,7 +47,7 @@
                         </p>
                     </div>
 
-                    <div class="quickFacts">
+                    <div class="quickFacts" data-balanced-grid data-grid-max="4" data-grid-min="140">
                         <div class="factItem">
                             <span class="factLabel">Latest Update</span>
                             <span class="factValue" data-project-latest-update></span>
@@ -71,7 +71,8 @@
 
         <div class="projectContent">
             <div class="projectMain">
-                <section class="contentSection sectionCard">
+                <nav class="projectContents" aria-label="On this page"><p>On this page</p><div><a href="#overview">Overview</a><a href="#project-at-a-glance">Project at a glance</a><a href="#project-breakdown">Project Breakdown</a><a href="#dbs-demo">Interface Preview</a><a href="#dbs-preserved">Main Functional Areas</a><a href="#capability-map">Capability Map</a><a href="#technical-stack">Technical Stack</a><a href="#development-plan">Development Plan</a><a href="#project-links">Project Links</a></div></nav>
+<section id="overview" class="contentSection sectionCard">
                         <h2>Overview</h2>
                         <p class="muted">
                             DBS Item Shop started from the idea of creating a website for the Djabusabi group that
@@ -87,20 +88,9 @@
                         </p>
                 </section>
 
-                <section class="contentSection sectionCard">
-                    <h2>Technical Stack</h2>
-                    <div class="techList">
-                        <span class="techItem">PHP</span>
-                        <span class="techItem">SQL</span>
-                        <span class="techItem">HTML</span>
-                        <span class="techItem">CSS</span>
-                        <span class="techItem">JavaScript</span>
-                        <span class="techItem">CRUD Patterns</span>
-                    </div>
-                </section>
-
-                <section class="contentSection sectionCard storySection">
-                    <div class="metricsGrid">
+<section id="project-at-a-glance" class="contentSection sectionCard storySection">
+                    <h2>Project at a glance</h2>
+<div class="metricsGrid" data-balanced-grid data-grid-max="4" data-grid-min="200">
                         <div class="metricCard">
                             <div class="metricValue grad2">18</div>
                             <div class="metricLabel">Use Cases</div>
@@ -124,7 +114,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard storySection">
+<section id="project-breakdown" class="contentSection sectionCard storySection">
                     <div class="storyIntro">
                         <h2>Project Breakdown</h2>
                         <p class="muted">
@@ -133,10 +123,10 @@
                         </p>
                     </div>
 
-                    <div class="storyFlow">
+                    <div class="storyFlow" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <div class="storyCard storyProblem">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x26A0;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-triangle-alert.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Theme</span>
                             </div>
                             <p class="muted">
@@ -153,7 +143,7 @@
 
                         <div class="storyCard storyIdea">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x1F4A1;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-lightbulb.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Customer</span>
                             </div>
                             <p class="muted">
@@ -169,7 +159,7 @@
 
                         <div class="storyCard storySolution">
                             <div class="storyCardHeader">
-                                <span class="storyIcon" aria-hidden="true">&#x2705;</span>
+                                <span class="storyIcon" aria-hidden="true"><img class="symbolIcon" src="/assets/icons/ui-circle-check.png" width="24" height="24" alt="" aria-hidden="true"></span>
                                 <span class="storyTag">Admin</span>
                             </div>
                             <p class="muted">
@@ -185,15 +175,56 @@
                     </div>
                 </section>
 
-                <section id="dbs-preserved" class="contentSection sectionCard">
+<section id="dbs-demo" class="contentSection sectionCard">
+                    <h2>Interface Preview</h2>
+                    <p class="muted">
+                        Embedded Djabusabi screens presenting the catalog layout, product page, login flow, and
+                        storefront navigation used in the project. This is a static website version from the original. Full project report:
+                        <code>/demos/dbs-item-shop/ex4_report.pdf</code>.
+                    </p>
+
+                    <div class="dbsPreviewLinks">
+                        <a href="/demos/dbs-item-shop/ex4_report.pdf" class="dbsPreviewLink" target="_blank" rel="noopener">
+                            Project Report
+                        </a>
+                        <a href="/demos/dbs-item-shop/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
+                            Preview Home
+                        </a>
+                        <a href="/demos/dbs-item-shop/store/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
+                            Preview Store
+                        </a>
+                        <a href="/demos/dbs-item-shop/store/item/index.html?itemId=1" class="dbsPreviewLink" target="_blank" rel="noopener">
+                            Preview Product
+                        </a>
+                        <a href="/demos/dbs-item-shop/account/login/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
+                            Preview Login
+                        </a>
+                    </div>
+
+                        <div class="ledWebsiteEmbed ledWebsiteEmbed--main dbsWebsiteEmbed">
+                            <div class="embedHeader">
+                                <a href="/demos/dbs-item-shop/index.html" class="embedBadge" target="_blank" rel="noopener">
+                                    Open in New Tab
+                                </a>
+                            </div>
+                            <iframe
+                                src="/demos/dbs-item-shop/index.html"
+                                class="websiteFrame"
+                                title="DBS Item Shop interface preview"
+                                loading="lazy"
+                            ></iframe>
+                        </div>
+                </section>
+
+<section id="dbs-preserved" class="contentSection sectionCard">
                     <h2>Main Functional Areas</h2>
                     <p class="muted">
                         These are the main application areas represented throughout the use cases, mockups, and database model.
                     </p>
 
-                    <div class="interfaceComponents">
+                    <div class="interfaceComponents" data-balanced-grid data-grid-max="3" data-grid-min="240">
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4F1;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-smartphone.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Authentication and Signup</h3>
                                 <p class="muted smallText">
@@ -205,7 +236,7 @@
                         </article>
 
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F50D;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-search.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Catalog Search and Filters</h3>
                                 <p class="muted smallText">
@@ -217,7 +248,7 @@
                         </article>
 
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F464;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Product Detail and Cart</h3>
                                 <p class="muted smallText">
@@ -229,7 +260,7 @@
                         </article>
 
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x2699;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Personal Area and Orders</h3>
                                 <p class="muted smallText">
@@ -241,7 +272,7 @@
                         </article>
 
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F3A8;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-panels-top-left.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Checkout Flow</h3>
                                 <p class="muted smallText">
@@ -253,7 +284,7 @@
                         </article>
 
                         <article class="interfaceCard">
-                            <div class="interfaceIconLarge">&#x1F4E6;</div>
+                            <div class="interfaceIconLarge"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div class="interfaceBody">
                                 <h3>Admin and Support Tools</h3>
                                 <p class="muted smallText">
@@ -266,7 +297,7 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="capability-map" class="contentSection sectionCard">
                     <h2>Capability Map</h2>
                     <p class="muted">
                         The project is organized around pages, entities, and responsibilities. This table keeps that
@@ -323,7 +354,19 @@
                     </div>
                 </section>
 
-                <section class="contentSection sectionCard">
+<section id="technical-stack" class="contentSection sectionCard">
+                    <h2>Technical Stack</h2>
+                    <div class="techList">
+                        <span class="techItem">PHP</span>
+                        <span class="techItem">SQL</span>
+                        <span class="techItem">HTML</span>
+                        <span class="techItem">CSS</span>
+                        <span class="techItem">JavaScript</span>
+                        <span class="techItem">CRUD Patterns</span>
+                    </div>
+                </section>
+
+<section id="development-plan" class="contentSection sectionCard">
                     <h2>Development Plan</h2>
                     <p class="muted">
                         The implementation was divided into four phases, with responsibilities shared between the two
@@ -381,48 +424,7 @@
                     </div>
                 </section>
 
-                <section id="dbs-demo" class="contentSection sectionCard">
-                    <h2>Interface Preview</h2>
-                    <p class="muted">
-                        Embedded Djabusabi screens presenting the catalog layout, product page, login flow, and
-                        storefront navigation used in the project. This is a static website version from the original. Full project report:
-                        <code>/demos/dbs-item-shop/ex4_report.pdf</code>.
-                    </p>
-
-                    <div class="dbsPreviewLinks">
-                        <a href="/demos/dbs-item-shop/ex4_report.pdf" class="dbsPreviewLink" target="_blank" rel="noopener">
-                            Project Report
-                        </a>
-                        <a href="/demos/dbs-item-shop/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
-                            Preview Home
-                        </a>
-                        <a href="/demos/dbs-item-shop/store/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
-                            Preview Store
-                        </a>
-                        <a href="/demos/dbs-item-shop/store/item/index.html?itemId=1" class="dbsPreviewLink" target="_blank" rel="noopener">
-                            Preview Product
-                        </a>
-                        <a href="/demos/dbs-item-shop/account/login/index.html" class="dbsPreviewLink" target="_blank" rel="noopener">
-                            Preview Login
-                        </a>
-                    </div>
-            
-                        <div class="ledWebsiteEmbed ledWebsiteEmbed--main dbsWebsiteEmbed">
-                            <div class="embedHeader">
-                                <a href="/demos/dbs-item-shop/index.html" class="embedBadge" target="_blank" rel="noopener">
-                                    Open in New Tab
-                                </a>
-                            </div>
-                            <iframe
-                                src="/demos/dbs-item-shop/index.html"
-                                class="websiteFrame"
-                                title="DBS Item Shop interface preview"
-                                loading="lazy"
-                            ></iframe>
-                        </div>
-                </section>
-
-                <section class="contentSection sectionCard ctaSection dbsCtaSection">
+<section id="project-links" class="contentSection sectionCard ctaSection dbsCtaSection">
                     <div class="dbsCtaHeader">
                         <img
                             src="/demos/dbs-item-shop/assets/logos/logo_vigo.png"
@@ -449,7 +451,7 @@
                             Open Preview Repository
                         </a>
                         <a href="/index.html#projects" class="btn secondary">
-                            &larr; Back to Projects
+                            <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
                         </a>
                     </div>
                 </section>

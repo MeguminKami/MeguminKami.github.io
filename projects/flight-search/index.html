@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Flight Deal Finder - A privacy-first local desktop app for discovering cheap round trips inside a date window.">
     <title>Flight Deal Finder — Project</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/site/mark.svg">
+    <link rel="icon" type="image/png" href="/assets/site/mark.png">
     <link rel="stylesheet" href="/styles/main.css">
     <meta name="theme-color" content="#f6f3ef">
 </head>
@@ -17,7 +17,7 @@
     <div id="siteHeader" class="siteHeader"></div>
 
     <a href="/index.html#projects" class="backLink">
-        ? Back to Projects
+        <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="24" height="24" alt="" aria-hidden="true"> Back to Projects
     </a>
 
     <main id="main" class="projectArticle projectArticle--wide flightProject">
@@ -43,7 +43,7 @@
                         </p>
                     </div>
 
-                    <div class="quickFacts">
+                    <div class="quickFacts" data-balanced-grid data-grid-max="4" data-grid-min="140">
                         <div class="factItem">
                             <span class="factLabel">Latest Update</span>
                             <span class="factValue" data-project-latest-update>2025</span>
@@ -67,7 +67,8 @@
 
         <div class="projectContent">
             <div class="projectMain">
-                    <section class="contentSection sectionCard">
+                    <nav class="projectContents" aria-label="On this page"><p>On this page</p><div><a href="#overview">Overview</a><a href="#video-walkthrough">Video Walkthrough</a><a href="#key-features">Key Features</a><a href="#how-to-use">How to Use</a><a href="#dark-and-light-modes">Dark and Light Modes</a><a href="#technical-stack">Technical Stack</a><a href="#internal-search-pipeline">Internal Search Pipeline</a><a href="#architecture-overview">Architecture Overview</a><a href="#limitations-notes">Limitations &amp; Notes</a><a href="#future-improvements">Future Improvements</a><a href="#project-links">Project Links</a></div></nav>
+<section id="overview" class="contentSection sectionCard">
                         <h2>Overview</h2>
                         <p class="muted">
                             Flight Deal Finder is a local desktop application built with Python and NiceGUI. It searches cached
@@ -75,7 +76,7 @@
                             direct links to booking tools with the dates already filled. It runs 100% locally with no tracking
                             and is meant for inspiration rather than final booking.
                         </p>
-                        <div class="storyFlow">
+                        <div class="storyFlow" data-balanced-grid data-grid-max="3" data-grid-min="240">
                             <div class="storyCard storyProblem">
                                 <div class="storyCardHeader">
                                     <span class="storyIcon" aria-hidden="true">??</span>
@@ -126,24 +127,28 @@
                         </div>
                     </section>
 
-                    <section class="contentSection sectionCard">
-                        <h2>Technical Stack</h2>
-                        <div class="techList">
-                            <span class="techItem">Python</span>
-                            <span class="techItem">NiceGUI</span>
-                            <span class="techItem">Asynchronous I/O</span>
-                            <span class="techItem">Amadeus API</span>
-                            <span class="techItem">Travelpayouts API</span>
-                            <span class="techItem">SQLite</span>
-                            <span class="techItem">JavaScript</span>
-                            <span class="techItem">HTML</span>
-                            <span class="techItem">CSS</span>
+<section id="video-walkthrough" class="contentSection sectionCard">
+                        <h2>Video Walkthrough</h2>
+                        <div class="localVideo">
+                            <video
+                                controls
+                                preload="metadata"
+                                playsinline
+                                poster="/assets/projects/flight-search/cover_dark.png"
+                                title="Flight Deal Finder demo video"
+                            >
+                                <source src="/assets/site/flight-demo.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
                         </div>
+                        <p class="smallText muted" style="margin-top: 0.75rem;">
+                            Short demo of Flight Deal Finder in action showing the main features and workflow.
+                        </p>
                     </section>
 
-                    <section class="contentSection sectionCard">
+<section id="key-features" class="contentSection sectionCard">
                         <h2>Key Features</h2>
-                        <div class="featureGrid">
+                        <div class="featureGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                             <div class="featureCard">
                                 <div class="featureIcon">??</div>
                                 <h3>Flexible Dates</h3>
@@ -203,167 +208,9 @@
                         </div>
                     </section>
 
-                    <section class="contentSection sectionCard">
-                        <h2>Dark and Light Modes</h2>
-                        <div class="beforeAfter">
-                            <div class="baContainer">
-                                <img
-                                        src="/assets/projects/flight-search/cover_light.png"
-                                        alt="Before state"
-                                        class="baImageBefore"
-                                >
-                                <div class="baImageAfter" style="background-image: url('/assets/projects/flight-search/cover_dark.png');"></div>
-                                <input
-                                        type="range"
-                                        min="0"
-                                        max="100"
-                                        value="50"
-                                        class="baSlider"
-                                        aria-label="Dark and Light mode comparison slider"
-                                >
-                                <div class="baLine"></div>
-                            </div>
-                        </div>
-                    </section>
-
-                    
-                    <section class="contentSection sectionCard">
-                        <h2>Video Walkthrough</h2>
-                        <div class="localVideo">
-                            <video
-                                controls
-                                preload="metadata"
-                                playsinline
-                                poster="/assets/projects/flight-search/cover_dark.png"
-                                title="Flight Deal Finder demo video"
-                            >
-                                <source src="/assets/site/flight-demo.mp4" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                        </div>
-                        <p class="smallText muted" style="margin-top: 0.75rem;">
-                            Short demo of Flight Deal Finder in action showing the main features and workflow.
-                        </p>
-                    </section>
-
-                    <section class="contentSection sectionCard">
-                        <h2>Internal Search Pipeline</h2>
-                        <p class="muted">
-                            A fast, constraint-first pipeline that keeps results deterministic, searchable, and easy to compare.
-                        </p>
-                        <ol class="searchSteps">
-                            <li>Validate inputs and date constraints.</li>
-                            <li>Expand destinations and generate valid depart/return pairs inside the window.</li>
-                            <li>Make API calls to AmadeusClient, with progress callbacks updating the UI.</li>
-                            <li>On API/auth failures, fall back to <code>TravelpayoutsClient</code>.</li>
-                            <li>Cache responses in <code>flight_cache.db</code> (6-hour TTL) and build <code>FlightDeal</code> objects.</li>
-                            <li>Paginate results and render cards with Google Flights / Booking.com links.</li>
-                        </ol>
-
-                        <div class="calloutBox calloutInfo">
-                            <div class="calloutIcon">&#x2139;</div>
-                            <div>
-                                <h4>Search Window vs. Trip Duration</h4>
-                                <p class="smallText">
-                                    The search window defines when departures can happen. Trip duration defines how long the
-                                    vacation lasts. They are independent inputs, so a 30-day window can still search for 3-7 day
-                                    trips.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    
-                    
-                    <section class="contentSection sectionCard">
-                        <h2>Architecture Overview</h2>
-                        <p class="muted">
-                            This Flight Deal Finder application follows a multi-tier architecture with a local NiceGUI
-                            presentation layer, a central controller, data access + caching, and a dual-provider API layer,
-                            supported by configuration and link generation.
-                        </p>
-
-                        <div class="architectureBox">
-                            <img
-                                src="/assets/projects/flight-search/diagram.png"
-                                alt="Flight Deal Finder architecture overview diagram"
-                                class="architectureDiagram"
-                                loading="lazy"
-                            >
-                        </div>
-
-                        <div class="architectureGrid">
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F4BB;</div>
-                                <h3>User Interface</h3>
-                                <p class="smallText muted">
-                                    NiceGUI serves a local web UI, based on HTML/CSS/JS, with components for search inputs, results display, pagination, and settings.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F511;</div>
-                                <h3>Config</h3>
-                                <p class="smallText muted">
-                                    API keys, cache settings, and app preferences are loaded through a config module that abstracts file access and environment variables.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F9E0;</div>
-                                <h3>UI Controller</h3>
-                                <p class="smallText muted">
-                                    Central controller manages search state, coordinates between the UI and data layers, and handles user interactions like search initiation, cancellation, and pagination.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x2699;</div>
-                                <h3>Search Engine</h3>
-                                <p class="smallText muted">
-                                    Core logic for generating date pairs, validating constraints, and orchestrating API calls with progress updates.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F4BE;</div>
-                                <h3>Cache</h3>
-                                <p class="smallText muted">
-                                    SQLite database with a 6-hour TTL to store API responses and reduce redundant calls, improving speed and reliability.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F6EB;</div>
-                                <h3>Airports</h3>
-                                <p class="smallText muted">
-                                    Local module to load and search airport data from <code>airports.json</code>, supporting IATA, country, and continent lookups.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F4E6;</div>
-                                <h3>APIs</h3>
-                                <p class="smallText muted">
-                                    <code>AmadeusClient</code> is primary, with <code>TravelpayoutsClient</code> as fallback on
-                                    API/auth failures.
-                                </p>
-                            </div>
-
-                            <div class="architectureCard">
-                                <div class="architectureIcon">&#x1F517;</div>
-                                <h3>Links</h3>
-                                <p class="smallText muted">
-                                    Google Flights and Booking.com URLs are encoded with dates + cities for one-click handoff.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-
-                    <section class="contentSection sectionCard">
+<section id="how-to-use" class="contentSection sectionCard">
                         <h2>How to Use</h2>
-                        <div class="processSteps">
+                        <div class="processSteps" data-balanced-grid data-grid-max="3" data-grid-min="240">
                             <div class="processStep">
                                 <div class="stepNumber">1</div>
                                 <h4>Download the installer</h4>
@@ -402,11 +249,160 @@
                         </div>
                     </section>
 
-                    
-                    <section class="contentSection sectionCard">
+<section id="dark-and-light-modes" class="contentSection sectionCard">
+                        <h2>Dark and Light Modes</h2>
+                        <div class="beforeAfter">
+                            <div class="baContainer">
+                                <img
+                                        src="/assets/projects/flight-search/cover_light.png"
+                                        alt="Before state"
+                                        class="baImageBefore"
+                                >
+                                <div class="baImageAfter" style="background-image: url('/assets/projects/flight-search/cover_dark.png');"></div>
+                                <input
+                                        type="range"
+                                        min="0"
+                                        max="100"
+                                        value="50"
+                                        class="baSlider"
+                                        aria-label="Dark and Light mode comparison slider"
+                                >
+                                <div class="baLine"></div>
+                            </div>
+                        </div>
+                    </section>
+
+<section id="technical-stack" class="contentSection sectionCard">
+                        <h2>Technical Stack</h2>
+                        <div class="techList">
+                            <span class="techItem">Python</span>
+                            <span class="techItem">NiceGUI</span>
+                            <span class="techItem">Asynchronous I/O</span>
+                            <span class="techItem">Amadeus API</span>
+                            <span class="techItem">Travelpayouts API</span>
+                            <span class="techItem">SQLite</span>
+                            <span class="techItem">JavaScript</span>
+                            <span class="techItem">HTML</span>
+                            <span class="techItem">CSS</span>
+                        </div>
+                    </section>
+
+<section id="internal-search-pipeline" class="contentSection sectionCard">
+                        <h2>Internal Search Pipeline</h2>
+                        <p class="muted">
+                            A fast, constraint-first pipeline that keeps results deterministic, searchable, and easy to compare.
+                        </p>
+                        <ol class="searchSteps">
+                            <li>Validate inputs and date constraints.</li>
+                            <li>Expand destinations and generate valid depart/return pairs inside the window.</li>
+                            <li>Make API calls to AmadeusClient, with progress callbacks updating the UI.</li>
+                            <li>On API/auth failures, fall back to <code>TravelpayoutsClient</code>.</li>
+                            <li>Cache responses in <code>flight_cache.db</code> (6-hour TTL) and build <code>FlightDeal</code> objects.</li>
+                            <li>Paginate results and render cards with Google Flights / Booking.com links.</li>
+                        </ol>
+
+                        <div class="calloutBox calloutInfo">
+                            <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-info.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                            <div>
+                                <h4>Search Window vs. Trip Duration</h4>
+                                <p class="smallText">
+                                    The search window defines when departures can happen. Trip duration defines how long the
+                                    vacation lasts. They are independent inputs, so a 30-day window can still search for 3-7 day
+                                    trips.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+
+<section id="architecture-overview" class="contentSection sectionCard">
+                        <h2>Architecture Overview</h2>
+                        <p class="muted">
+                            This Flight Deal Finder application follows a multi-tier architecture with a local NiceGUI
+                            presentation layer, a central controller, data access + caching, and a dual-provider API layer,
+                            supported by configuration and link generation.
+                        </p>
+
+                        <div class="architectureBox">
+                            <img
+                                src="/assets/projects/flight-search/diagram.png"
+                                alt="Flight Deal Finder architecture overview diagram"
+                                class="architectureDiagram"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="architectureGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-app-window.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>User Interface</h3>
+                                <p class="smallText muted">
+                                    NiceGUI serves a local web UI, based on HTML/CSS/JS, with components for search inputs, results display, pagination, and settings.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>Config</h3>
+                                <p class="smallText muted">
+                                    API keys, cache settings, and app preferences are loaded through a config module that abstracts file access and environment variables.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-cpu.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>UI Controller</h3>
+                                <p class="smallText muted">
+                                    Central controller manages search state, coordinates between the UI and data layers, and handles user interactions like search initiation, cancellation, and pagination.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-settings-2.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>Search Engine</h3>
+                                <p class="smallText muted">
+                                    Core logic for generating date pairs, validating constraints, and orchestrating API calls with progress updates.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-save.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>Cache</h3>
+                                <p class="smallText muted">
+                                    SQLite database with a 6-hour TTL to store API responses and reduce redundant calls, improving speed and reliability.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>Airports</h3>
+                                <p class="smallText muted">
+                                    Local module to load and search airport data from <code>airports.json</code>, supporting IATA, country, and continent lookups.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>APIs</h3>
+                                <p class="smallText muted">
+                                    <code>AmadeusClient</code> is primary, with <code>TravelpayoutsClient</code> as fallback on
+                                    API/auth failures.
+                                </p>
+                            </div>
+
+                            <div class="architectureCard">
+                                <div class="architectureIcon"><img class="symbolIcon" src="/assets/icons/ui-cable.png" width="24" height="24" alt="" aria-hidden="true"></div>
+                                <h3>Links</h3>
+                                <p class="smallText muted">
+                                    Google Flights and Booking.com URLs are encoded with dates + cities for one-click handoff.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+
+<section id="limitations-notes" class="contentSection sectionCard">
                         <h2>Limitations & Notes</h2>
                         <div class="calloutBox calloutWarning">
-                            <div class="calloutIcon">&#x26A0;</div>
+                            <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-triangle-alert.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div>
                                 <h4>Cached data awareness</h4>
                                 <p class="smallText">
@@ -417,7 +413,7 @@
                         </div>
 
                         <div class="calloutBox calloutInfo">
-                            <div class="calloutIcon">&#x2139;</div>
+                            <div class="calloutIcon"><img class="symbolIcon" src="/assets/icons/ui-info.png" width="24" height="24" alt="" aria-hidden="true"></div>
                             <div>
                                 <h4>Window size matters</h4>
                                 <p class="smallText">
@@ -427,9 +423,9 @@
                             </div>
                         </div>
 
-                        <div class="tipsGrid">
+                        <div class="tipsGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                             <div class="tipsCard">
-                                <div class="tipsIcon">&#x23F3;</div>
+                                <div class="tipsIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <div>
                                     <h4>Large searches take longer</h4>
                                     <p class="smallText muted">
@@ -438,7 +434,7 @@
                                 </div>
                             </div>
                             <div class="tipsCard">
-                                <div class="tipsIcon">&#x1F9ED;</div>
+                                <div class="tipsIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <div>
                                     <h4>Use constraints to guide discovery</h4>
                                     <p class="smallText muted">
@@ -447,7 +443,7 @@
                                 </div>
                             </div>
                             <div class="tipsCard">
-                                <div class="tipsIcon">&#x2705;</div>
+                                <div class="tipsIcon"><img class="symbolIcon" src="/assets/icons/ui-circle-check.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <div>
                                     <h4>Always verify on booking sites</h4>
                                     <p class="smallText muted">
@@ -458,34 +454,32 @@
                         </div>
                     </section>
 
-
-                    
-                    <section class="contentSection sectionCard">
+<section id="future-improvements" class="contentSection sectionCard">
                         <h2>Future Improvements</h2>
-                        <div class="improvementGrid">
+                        <div class="improvementGrid" data-balanced-grid data-grid-max="3" data-grid-min="240">
                             <div class="improvementCard">
-                                <div class="improvementIcon">&#x1F9ED;</div>
+                                <div class="improvementIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Multi-city & open-jaw</h3>
                                 <p class="smallText muted">
                                     Plan more complex routes without losing the fast window-first workflow.
                                 </p>
                             </div>
                             <div class="improvementCard">
-                                <div class="improvementIcon">&#x1F4E4;</div>
+                                <div class="improvementIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Export results</h3>
                                 <p class="smallText muted">
                                     One-click CSV or PDF exports for sharing and trip planning.
                                 </p>
                             </div>
                             <div class="improvementCard">
-                                <div class="improvementIcon">&#x1F3AF;</div>
+                                <div class="improvementIcon"><img class="symbolIcon" src="/assets/icons/ui-gauge.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Airline & budget filters</h3>
                                 <p class="smallText muted">
                                     Narrow results to preferred carriers and price ceilings.
                                 </p>
                             </div>
                             <div class="improvementCard">
-                                <div class="improvementIcon">&#x1F9F9;</div>
+                                <div class="improvementIcon"><img class="symbolIcon" src="/assets/icons/ui-code-xml.png" width="24" height="24" alt="" aria-hidden="true"></div>
                                 <h3>Smarter freshness cues</h3>
                                 <p class="smallText muted">
                                     Clear cache indicators and optional refresh actions for newer data.
@@ -494,7 +488,7 @@
                         </div>
                     </section>
 
-                    <section class="contentSection sectionCard ctaSection">
+<section id="project-links" class="contentSection sectionCard ctaSection">
                         <h2>Project Links</h2>
                         <p class="muted smallText">Download builds, browse the source, or head back to all projects.</p>
                         <div class="projectLinks">
@@ -505,7 +499,7 @@
                                 View Releases
                             </a>
                             <a href="/index.html#projects" class="btn secondary">
-                                &larr; Back to Projects
+                                <img class="symbolIcon" src="/assets/icons/ui-arrow-left.png" width="20" height="20" alt="" aria-hidden="true"> Back to Projects
                             </a>
                         </div>
                     </section>
@@ -520,7 +514,7 @@
 
 <!-- Lightbox Modal -->
 <div id="lightbox" class="lightbox" aria-hidden="true">
-    <button class="lightboxClose" aria-label="Close lightbox">?</button>
+    <button class="lightboxClose" aria-label="Close lightbox"><img class="symbolIcon" src="/assets/icons/ui-x.png" width="24" height="24" alt="" aria-hidden="true"></button>
     <img id="lightboxImg" src="" alt="" class="lightboxImage">
     <div class="lightboxCaption" id="lightboxCaption"></div>
 </div>
