@@ -1,0 +1,16 @@
+.technologyIcons { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; padding: 3px; border-radius: 4px; background: #fff; vertical-align: middle; }
+.technologyIcons img { display: block; width: 20px; height: 20px; object-fit: contain; }
+.technologyTag { display: inline-flex; align-items: center; gap: 7px; }
+.cardBadge .technologyIcons { padding: 4px; }
+.card .tags > .technologyTag { padding: 4px 8px 4px 5px; }
+.card .tags .technologyIcons { padding: 2px; }
+.card .tags .technologyIcons img { width: 17px; height: 17px; }
+.filters .pill { display: inline-flex; align-items: center; gap: 8px; }
+.filters .technologyIcons { padding: 2px; }
+.filters .technologyIcons img { width: 20px; height: 20px; }
+.expertise dd [data-tech-label] { display: inline-flex; align-items: center; gap: 5px; margin-block: 4px; }
+.expertise dd .technologyIcons img { width: 18px; height: 18px; }
+.projectTechStack { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.projectTechStack > .technologyTag { min-height: 40px; padding: 5px 10px 5px 5px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); font-size: 13px; }
+.iconCredits { margin: 0 0 20px; color: var(--text-muted); font-size: 11px; }
+@media (min-width: 1101px) { .cardBody { padding: 24px; } .projectTitleLink { min-height: 65px; align-items: flex-start; } .cardDescription { font-size: 15px; } .cardHighlights { padding-left: 12px; } .cardHighlights li { font-size: 13px; } }

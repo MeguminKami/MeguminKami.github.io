@@ -1,4 +1,5 @@
-﻿import { humanStatus } from './project-cards.js';
+import { humanStatus } from './project-cards.js';
+import { appendTechnologyIcon } from './technology-icons.js';
 
 export function matchesProject(project, technology, status, query) {
     const tags = String(project.tags || '').split(' ').filter(Boolean);
@@ -28,6 +29,7 @@ export function initFilters() {
             button.className = 'pill';
             button.dataset.filter = tag;
             button.textContent = labels[tag] || tag;
+            appendTechnologyIcon(button, labels[tag] || tag);
             button.setAttribute('aria-pressed', 'false');
             filters.append(button);
         }

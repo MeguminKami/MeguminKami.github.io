@@ -35,7 +35,8 @@
       "highlights": [
         "Budget & trip-duration filters",
         "Paginated flight results"
-      ]
+      ],
+      "primaryTechnology": "Python"
     },
     {
       "title": "YTGrab",
@@ -72,7 +73,8 @@
       "highlights": [
         "Video & audio quality selection",
         "Queued batch downloads"
-      ]
+      ],
+      "primaryTechnology": "Python"
     },
     {
       "title": "Simulation Framework",
@@ -109,7 +111,8 @@
       "highlights": [
         "Discrete-event simulation",
         "What-if scenarios with real data"
-      ]
+      ],
+      "primaryTechnology": "Python"
     },
     {
       "title": "Production Planner",
@@ -146,7 +149,8 @@
       "highlights": [
         "DFS & BFS scheduling",
         "Production-line optimization"
-      ]
+      ],
+      "primaryTechnology": "Python"
     },
     {
       "title": "ESP32 LED Controller",
@@ -188,7 +192,8 @@
       "highlights": [
         "On-device FastLED animations",
         "Live Wi-Fi control at led.local"
-      ]
+      ],
+      "primaryTechnology": "Arduino"
     },
     {
       "title": "Gerador de Sopas de Letras",
@@ -226,7 +231,8 @@
       "highlights": [
         "Battle pages & puzzle books",
         "LaTeX export workflow"
-      ]
+      ],
+      "primaryTechnology": "Python"
     },
     {
       "title": "Batalha Naval RPG",
@@ -264,7 +270,8 @@
       "highlights": [
         "Character skills & tactical combat",
         "CPU opponent & online multiplayer"
-      ]
+      ],
+      "primaryTechnology": "C++"
     },
     {
       "title": "DBS Item Shop",
@@ -303,7 +310,8 @@
       "highlights": [
         "Accounts, cart & checkout",
         "Product & user administration"
-      ]
+      ],
+      "primaryTechnology": "PHP"
     },
     {
       "title": "Terminal Games Collection",
@@ -341,7 +349,8 @@
       "highlights": [
         "Three playable browser ports",
         "Original C/C++ source preserved"
-      ]
+      ],
+      "primaryTechnology": "C++"
     },
     {
       "title": "Conveyor Sorting State Machines",
@@ -380,7 +389,8 @@
       "highlights": [
         "Interacting state machines",
         "Modbus TCP & edge detection"
-      ]
+      ],
+      "primaryTechnology": "C"
     }
   ]
 }

@@ -25,6 +25,7 @@ Open http://127.0.0.1:4173. The build writes the public website to `dist/` and e
   "badge": "Project category",
   "status": "in-progress",
   "accent": "purple",
+  "primaryTechnology": "Python",
   "highlights": ["First key capability", "Second key capability"],
   "latestUpdate": "2026-12-02",
   "description": "One or two sentences explaining what it does.",
@@ -45,7 +46,7 @@ Open http://127.0.0.1:4173. The build writes the public website to `dist/` and e
 3. If there is a case study, copy [the case-study template](./docs/project-template.html) to `projects/<project-name>/index.html`, then replace the content. Give every project its own page and set `viewHref` to that route. Cards link directly to the page; there are no quick-preview dialogs.
 4. Run `npm test` and preview the result. Technology filters and status options are generated from the catalogue automatically; newest updates appear first. Existing tags are `python`, `c-cpp`, `plc`, `arduino`, `php`, and `js`; additional tag values work too.
 
-Card accents: `purple`, `green`, `peach`, or `sand`. Add two short, factual `highlights` to emphasize what the project does. These also appear in search.
+The grid uses three columns above 1100px, two on tablets and one through 600px. Set `primaryTechnology` to the actual main technology (for example `Python`, `C`, `C++`, `Arduino` or `PHP`): its brand colour and local logo identify the card. `accent` (`purple`, `green`, `peach`, or `sand`) is the fallback for technologies without a registered brand. Add two short, factual `highlights` to emphasize what the project does. These also appear in search.
 
 Statuses: `complete`, `in-progress`, `paused`, `incomplete`, `to-be-started`. The existing date-object format `{ "date": "2026-12-02", "label": "Optional display label" }` also works.
 
@@ -78,3 +79,7 @@ No deployment has been made from this session. A Cloudflare account and producti
 ## Asset sources
 
 Homepage imagery comes from existing project screenshots, actual browser demos, or an existing generated puzzle PDF. The conveyor and planner covers are small SVG diagrams; the planner graphic is explicitly illustrative. Source information for the new raster derivatives is stored beside each image. Manrope is self-hosted under its SIL Open Font License.
+
+## Technology marks
+
+Local SVG marks appear in project badges, technology tags, filters, the About skill list and individual project pages. The shared registry is [technology-icons.js](./scripts/components/technology-icons.js); add mappings there rather than drawing substitutes. Concepts without a brand stay as text. Combined C/C++ and HTML/CSS labels show both marks. The full-colour assets and their pinned sources/licences are recorded in [icons-credits.json](./assets/icons/icons-credits.json). There are no runtime icon-CDN requests.

@@ -1,4 +1,5 @@
 import { getProjectLatestUpdate, loadProjectsData, sortProjectsByLatestUpdate, updateProjectsStat } from '../core/projects.js';
+import { appendTechnologyIcon, createTechnologyTag, getTechnology } from './technology-icons.js';
 
 export function normalizeStatus(status) {
     const value = String(status || '').toLowerCase().trim().replaceAll(' ', '-');
@@ -19,6 +20,11 @@ function renderProjectCards(grid, projects) {
         const article = document.createElement('article');
         article.className = 'card';
         article.dataset.accent = project.accent || 'purple';
+        const primaryTechnology = getTechnology(project.primaryTechnology);
+        if (primaryTechnology) {
+            article.dataset.technology = project.primaryTechnology;
+            article.style.setProperty('--card-accent', primaryTechnology.color);
+        }
         article.dataset.tags = (project.tagsData || []).join(' ');
         article.dataset.status = normalizeStatus(project.status);
         article.dataset.search = [project.title, project.description, project.badge, ...(project.tags || []), ...(project.highlights || [])].join(' ').toLowerCase();
@@ -36,7 +42,7 @@ function renderProjectCards(grid, projects) {
             img.className = 'frame__img';
             if (project.cover.srcset) {
                 img.srcset = project.cover.srcset;
-                img.sizes = '(max-width: 600px) 85vw, (min-width: 1440px) 560px, 42vw';
+                img.sizes = '(max-width: 600px) 85vw, (max-width: 1100px) 42vw, 29vw';
             }
             img.width = 1000;
             img.height = 600;
@@ -56,6 +62,7 @@ function renderProjectCards(grid, projects) {
         const category = document.createElement('span');
         category.className = 'cardBadge';
         category.textContent = project.badge || 'Project';
+        appendTechnologyIcon(category, project.primaryTechnology);
         const status = document.createElement('span');
         status.className = `projectStatus projectStatus--${normalizeStatus(project.status)}`;
         status.textContent = humanStatus(project.status);
@@ -84,11 +91,7 @@ function renderProjectCards(grid, projects) {
         footer.className = 'cardFooter';
         const tags = document.createElement('div');
         tags.className = 'tags';
-        for (const value of (project.tags || []).slice(0, 3)) {
-            const tag = document.createElement('span');
-            tag.textContent = value;
-            tags.append(tag);
-        }
+        for (const value of project.tags || []) tags.append(createTechnologyTag(value));
         const update = getProjectLatestUpdate(project);
         if (update?.display) {
             const date = document.createElement('time');

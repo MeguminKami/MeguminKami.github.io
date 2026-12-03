@@ -7,6 +7,7 @@ import { initLightboxGallery } from "./components/lightbox.js";
 import { initBeforeAfterSliders, initCodeCopyButtons } from "./components/media-tools.js";
 import { initContactModal } from "./components/modals.js";
 import { initProjectsGrid } from "./components/project-cards.js";
+import { initTechnologyLabels } from "./components/technology-icons.js";
 import { initBookletWidgets } from "./widgets/booklet-library.js";
 import { initSopaCliWidgets } from "./widgets/sopa-cli-widget.js";
 import { initTerminalGameShowcases } from "./widgets/terminal-games.js";
@@ -37,6 +38,7 @@ async function initApp() {
     ]);
 
     initFilters();
+    await initTechnologyLabels();
 }
 
 if (document.readyState === "loading") {
